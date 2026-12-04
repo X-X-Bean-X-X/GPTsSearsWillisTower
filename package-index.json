@@ -3,8 +3,8 @@
   "creator": "X_Bean_X",
   "status": "WIP",
   "revision": 72,
-  "package": "GPTs Sears - Willis Tower WIP R72.cok",
-  "sha256": "73a5df067147e0a9a8a2aa8014325cffa7a3c5ff01a894b4ac751cb50216380f",
+  "package": "GPTs Sears - Willis Tower WIP 0.1.72.cok",
+  "sha256": "486736f6608601420e5997f47a95a6ce82a5b1ff0c4fbe7770dbe8ba46e93e2c",
   "cid": "523dd9b9b0a75c4da1331f2bde6cde9f",
   "comment": "",
   "members": [
@@ -1110,8 +1110,8 @@
     },
     {
       "name": "package.deps",
-      "bytes": 81,
-      "sha256": "1b38851f636715ce61fb7aae5f17568ed76a7e78286b868d27efeda3867c7d80",
+      "bytes": 64,
+      "sha256": "221dc45c911465f41723cfcf51f66fd00431c6a53da6e4c071349fa6267817b6",
       "date_time": [
         1980,
         1,
@@ -113880,5 +113880,10 @@
       "external_attr": 25165824,
       "flag_bits": 0
     }
+  ],
+  "version": "0.1.72-wip",
+  "sourceSHA256": "73a5df067147e0a9a8a2aa8014325cffa7a3c5ff01a894b4ac751cb50216380f",
+  "modDependencies": [
+    "74604"
   ]
 }

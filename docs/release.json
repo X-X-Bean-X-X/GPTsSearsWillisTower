@@ -1,0 +1,8 @@
+{
+  "paradox": "https://mods.paradoxplaza.com/mods/170634/Windows",
+  "repository": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower",
+  "version": "0.1.72-wip",
+  "sha256": "486736f6608601420e5997f47a95a6ce82a5b1ff0c4fbe7770dbe8ba46e93e2c",
+  "requiredMod": "Anarchy 74604",
+  "status": "Public WIP; known feature limitations in the test report"
+}

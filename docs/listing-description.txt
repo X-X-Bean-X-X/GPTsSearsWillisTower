@@ -1,4 +1,4 @@
-GPT's Sears | Willis Tower by X_Bean_X â€” WIP
+GPT's Sears | Willis Tower by X_Bean_X - WIP
 
 This is an ongoing Chicago GPT project and is definitely a WORK IN PROGRESS (WIP).
 Comments, suggestions and reports of bugs you find are welcome. Please post them at the forum link below so we can track them together.
@@ -8,7 +8,7 @@ A detailed Sears | Willis Tower complex with furnished public interiors, rooftop
 Skydeck and The Ledge and Photos provide native upper-floor leisure destinations. Controlled tests have confirmed that existing Cims can travel upstairs, arrive and use these destinations. The figures posed inside three Ledge glass boxes are decorative.
 
 REQUIREMENTS
-Anarchy is required for the tested upgrade workflow. This is a native asset package; it contains no subscriber companion DLL. The final dependency list will be taken from the Editor sharing workflow and verified against the release package.
+Anarchy is required for the tested upgrade workflow. This is a native asset package; it contains no subscriber companion DLL. Required dependency: Anarchy (Paradox Mods 74604). Other DLC-dependent features require their corresponding owned game content.
 
 WIP LIMITATIONS
 Automatic creation of the eleven Galleria shop businesses, hotel and Morton's business operation, live photography, spontaneous upper-floor visitor volume, garage deliveries and tourist-bus boarding are not verified working features of this release. Paid observation tickets are not implemented. The observation-level restaurant is on hold. Furnished rooms, signs, props, icons and upgrade buttons do not by themselves prove business activity or transactions.
@@ -22,4 +22,4 @@ Forum / comments, suggestions and bug reports: Use the forum link below this lis
 
 Please include your game version, relevant mods, reproduction steps and a screenshot or log excerpt when reporting a bug. Do not post passwords, account tokens or private information.
 
-Release candidate: R72. Tested game build: Cities: Skylines II 1.7.0f1. This description is a publication draft until the release checks and links are complete.
+WIP version: 0.1.72 (native content R72). Tested game build: Cities: Skylines II 1.7.0f1. See the public release report for verified scope and remaining work.

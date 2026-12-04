@@ -2,7 +2,7 @@
 
 Creator: **X_Bean_X**. This is an ongoing Chicago GPT project and is definitely a **work in progress**.
 
-Comments, suggestions and bug reports are welcome at the forum link on the Paradox Mods listing. The published listing and forum URLs will be recorded in the release metadata after publication.
+Comments, suggestions and bug reports are welcome at the forum link on the Paradox Mods listing. The public listing is linked below. No generated forum link has been returned by Paradox yet.
 
 ## What this repository contains
 
@@ -32,7 +32,9 @@ The observation-level restaurant is on hold. The final test report accompanies t
 ## Links
 
 - [Support on Ko-fi](https://ko-fi.com/x_bean_x)
-- Paradox Mods listing and forum: recorded after publication.
+- [Paradox Mods WIP listing](https://mods.paradoxplaza.com/mods/170634/Windows)
+- [WIP release and downloads](https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v0.1.72-wip)
+- [Release test report](docs/release-test-report.md)
 
 ## Content notices
 

@@ -1,0 +1,6 @@
+{
+  "prompt": "Use case: compositing / ads-marketing. Asset type: a polished 16:9 Paradox Mods cover for this Cities: Skylines II project. Image 1 is the actual in-game screenshot and must be the visual base. Preserve the exact Sears | Willis Tower geometry, setbacks, proportions, twin antenna arrangement, window textures and night lighting, and its actual podium. Do not replace the building with a newly imagined tower. Remove all game UI bars, floating warning/service icons, cursor and performance graph. Keep the city as context; modestly crop for a stronger view of the tower. Add tasteful Chicago GPT title design in the dark-sky negative space, white and cyan lettering with restrained gold accents. Text verbatim: \"GPT's Sears | Willis Tower\"; secondary text \"CHICAGO GPT • X_Bean_X\"; a clear amber badge \"WORK IN PROGRESS\". A small caption \"IN-GAME BUILD\". The cover must visibly disclose WIP. No claims about operating shops, ticket sales or restaurant transactions. Keep the screenshot architecture faithful and recognizable, no extra buildings or Ledge boxes invented. Output a clean 1280x720-style landscape composition, opaque background.",
+  "use": "Promotional WIP cover, not raw validation evidence",
+  "source": "SkydeckLedge20261202/NativeVisualR72/ReleaseR72-Tower-Source-Night.png",
+  "output": "Preview.png"
+}
