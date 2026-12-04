@@ -1,0 +1,46 @@
+{
+"$id": 800012,
+"$type": "0|Game.Prefabs.RenderPrefab, Game",
+"name": "SWV18CatalogRetailCounter",
+"active": true,
+"version": 1,
+"m_prefabFormat": 0,
+"components": {
+"$id": 800010,
+"$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+"$rlength": 0,
+"$rcontent": [
+
+]
+},
+"m_GeometryAsset": $fstrref:"CID:dc444104aa285594926abbe2268cdf62",
+"m_SurfaceAssets": {
+"$id": 800011,
+"$type": "2|Colossal.IO.AssetDatabase.AssetReference`1[[Colossal.IO.AssetDatabase.SurfaceAsset, Colossal.IO.AssetDatabase, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], Colossal.IO.AssetDatabase",
+"$rlength": 1,
+"$rcontent": [
+$fstrref:"CID:ea1869c6aaa15a4b84626aaf3a6062c7"
+]
+},
+"m_Bounds": {
+"$type": "3|Colossal.Mathematics.Bounds3, Colossal.Mathematics",
+"min": {
+"$type": "4|Unity.Mathematics.float3, Unity.Mathematics",
+"x": -1.5,
+"y": 0.0,
+"z": -0.44999998807907104
+},
+"max": {
+"$type": 4,
+"x": 1.5,
+"y": 2.0250000953674316,
+"z": 0.44999998807907104
+}
+},
+"m_SurfaceArea": 36.0,
+"m_IndexCount": 108,
+"m_VertexCount": 72,
+"m_MeshCount": 1,
+"m_IsImpostor": false,
+"m_ManualVTRequired": false
+}

@@ -1,0 +1,197 @@
+{
+"$id": 800029,
+"$type": "0|Game.Prefabs.BuildingPrefab, Game",
+"name": "GPT's Sears | Willis Tower - Catalog Cafe by X_Bean_X",
+"active": true,
+"version": 1,
+"m_prefabFormat": 0,
+"components": {
+"$id": 800027,
+"$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+"$rlength": 5,
+"$rcontent": [
+{
+"$id": 800013,
+"$type": "2|Game.Prefabs.SignatureBuilding, Game",
+"name": "SignatureBuilding",
+"active": true,
+"m_ZoneType": $fstrref:"UnityGUID:1defdd6d1f1de974ca5227f5bd876cb4",
+"m_XPReward": 0,
+"m_UnlockEventImage": null
+},
+{
+"$id": 800018,
+"$type": "3|Game.Prefabs.BuildingProperties, Game",
+"name": "BuildingProperties",
+"active": true,
+"m_ResidentialProperties": 0,
+"m_AllowedSold": {
+"$id": 800014,
+"$type": "4|Game.Economy.ResourceInEditor[], Game",
+"$rlength": 1,
+"$rcontent": [
+6
+]
+},
+"m_AllowedInput": {
+"$id": 800015,
+"$type": 4,
+"$rlength": 0,
+"$rcontent": []
+},
+"m_AllowedManufactured": {
+"$id": 800016,
+"$type": 4,
+"$rlength": 0,
+"$rcontent": [
+
+]
+},
+"m_AllowedStored": {
+"$id": 800017,
+"$type": 4,
+"$rlength": 0,
+"$rcontent": [
+
+]
+},
+"m_SpaceMultiplier": 0.25
+},
+{
+"$id": 800019,
+"$type": "5|Game.Prefabs.ServiceConsumption, Game",
+"name": "ServiceConsumption",
+"active": true,
+"m_Upkeep": 50,
+"m_ElectricityConsumption": 20,
+"m_WaterConsumption": 10,
+"m_GarbageAccumulation": 1
+},
+{
+"$id": 800022,
+"$type": "6|Game.Prefabs.ObjectSubNets, Game",
+"name": "ObjectSubNets",
+"active": true,
+"m_SubNets": {
+"$id": 800021,
+"$type": "7|Game.Prefabs.ObjectSubNetInfo[], Game",
+"$rlength": 1,
+"$rcontent": [
+{
+"$id": 800020,
+"$type": "8|Game.Prefabs.ObjectSubNetInfo, Game",
+"m_NetPrefab": $fstrref:"UnityGUID:934ebd9cc66c40041bc631f0c53821d0",
+"m_BezierCurve": {
+"$type": "9|Colossal.Mathematics.Bezier4x3, Colossal.Mathematics",
+"a": {
+"$type": "10|Unity.Mathematics.float3, Unity.Mathematics",
+"x": -3.5,
+"y": 0.1,
+"z": 4.0
+},
+"b": {
+"$type": 10,
+"x": -2.275,
+"y": 0.1,
+"z": 3.5
+},
+"c": {
+"$type": 10,
+"x": 0.0,
+"y": 0.1,
+"z": 2.0
+},
+"d": {
+"$type": 10,
+"x": 0.0,
+"y": 0.1,
+"z": 1.0
+}
+},
+"m_NodeIndex": {
+"$type": "11|Unity.Mathematics.int2, Unity.Mathematics",
+"x": 0,
+"y": 1
+},
+"m_ParentMesh": {
+"$type": 11,
+"x": -1,
+"y": -1
+},
+"m_Upgrades": null
+}
+]
+}
+},
+{
+"$id": 800025,
+"$type": "12|Game.Prefabs.ObjectSubObjects, Game",
+"name": "ObjectSubObjects",
+"active": true,
+"m_SubObjects": {
+"$id": 800024,
+"$type": "13|Game.Prefabs.ObjectSubObjectInfo[], Game",
+"$rlength": 1,
+"$rcontent": [
+{
+"$id": 800023,
+"$type": "14|Game.Prefabs.ObjectSubObjectInfo, Game",
+"m_Object": $fstrref:"UnityGUID:c30226ded1fc8d64abee5d0bd2554bc4",
+"m_Position": {
+"$type": 10,
+"x": 0.0,
+"y": 0.1,
+"z": 1.0
+},
+"m_Rotation": {
+"$type": "15|Unity.Mathematics.quaternion, Unity.Mathematics",
+"value": {
+"$type": "16|Unity.Mathematics.float4, Unity.Mathematics",
+"x": 0.0,
+"y": 0.0,
+"z": 0.0,
+"w": 1.0
+}
+},
+"m_ParentMesh": -1,
+"m_Probability": 100
+}
+]
+}
+}
+]
+},
+"m_Meshes": {
+"$id": 800028,
+"$type": "17|Game.Prefabs.ObjectMeshInfo[], Game",
+"$rlength": 1,
+"$rcontent": [
+{
+"$id": 800026,
+"$type": "18|Game.Prefabs.ObjectMeshInfo, Game",
+"m_Mesh": $fstrref:"CID:ece340bb59e55e599b4ff6e288cf7459",
+"m_Position": {
+"$type": 10,
+"x": 0.0,
+"y": 0.0,
+"z": 0.0
+},
+"m_Rotation": {
+"$type": 15,
+"value": {
+"$type": 16,
+"x": 0.0,
+"y": 0.0,
+"z": 0.0,
+"w": 1.0
+}
+},
+"m_RequireState": 0
+}
+]
+},
+"m_Circular": false,
+"m_AccessType": 0,
+"m_LotWidth": 2,
+"m_LotDepth": 4
+}

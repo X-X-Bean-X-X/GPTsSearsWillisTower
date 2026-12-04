@@ -1,0 +1,23 @@
+{
+    "$id": 18000000,
+    "$type": "0|Game.Prefabs.EffectPrefab, Game",
+    "name": "SWV173ParkingNightSignal",
+    "active": true,
+    "version": 1,
+    "m_prefabFormat": 0,
+    "components": {
+        "$id": 18000001,
+        "$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+        "$rlength": 1,
+        "$rcontent": [
+{"$id": 25400001,"$type": "2|Game.Prefabs.Effects.LightEffect, Game","name": "LightEffect","active": true,"m_Type": 1,"m_SpotShape": 0,"m_AreaShape": 0,"m_Range": 12.0,"m_Intensity": 0.0,"m_LightIntensity": {"$id": 25400000,"$type": "3|Game.Prefabs.Effects.LightIntensity, Game","m_Intensity": 0.0,"m_LightUnit": 2},"m_LuxAtDistance": 5.0,"m_LightUnit": 2,"m_EnableSpotReflector": true,"m_SpotAngle": 150.0,"m_InnerSpotPercentage": 50.0,"m_ShapeRadius": 0.02500000037252903,"m_AspectRatio": 1.0,"m_ShapeWidth": 0.5,"m_ShapeHeight": 0.5,"m_UseColorTemperature": true,"m_Color": {"$type": "4|UnityEngine.Color, UnityEngine.CoreModule",1.0,0.8600000143051147,0.6499999761581421,1.0},"m_ColorTemperature": 6570.0,"m_Cookie": null,"m_AffectDiffuse": false,"m_AffectSpecular": false,"m_ApplyRangeAttenuation": true,"m_LightDimmer": 0.0,"m_LodBias": 0.0,"m_BarnDoorAngle": 0.0,"m_BarnDoorLength": 0.0,"m_UseVolumetric": false,"m_VolumetricDimmer": 0.0,"m_VolumetricFadeDistance": 10000.0}
+]
+    },
+    "m_Conditions": {
+        "$type": "5|Game.Prefabs.EffectCondition, Game",
+        "m_RequiredFlags": 8192,
+        "m_ForbiddenFlags": 0,
+        "m_IntensityFlags": 0
+    },
+    "m_DisableDistanceCulling": true
+}

@@ -1,0 +1,69 @@
+{
+    "$id": 19000000,
+    "$type": "0|Game.Prefabs.StaticObjectPrefab, Game",
+    "name": "SWV173ParkingNightSignObject",
+    "active": true,
+    "version": 1,
+    "m_prefabFormat": 0,
+    "components": {
+        "$id": 19000001,
+        "$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+        "$rlength": 1,
+        "$rcontent": [
+            {
+                "$id": 19000002,
+                "$type": "2|Game.Prefabs.EffectSource, Game",
+                "name": "EffectSource",
+                "active": true,
+                "m_Effects": {
+                    "$id": 19000003,
+                    "$type": "3|System.Collections.Generic.List`1[[Game.Prefabs.EffectSource+EffectSettings, Game]], mscorlib",
+                    "$rlength": 1,
+                    "$rcontent": [
+                        {
+                            "$id": 19000004,
+                            "$type": "4|Game.Prefabs.EffectSource+EffectSettings, Game",
+                            "m_Effect": $fstrref:"CID:79808132166591a78aacff646e129cea",
+                            "m_PositionOffset": {"$type": "5|Unity.Mathematics.float3, Unity.Mathematics","x": 57.6,"y": 5.1,"z": 3.4},
+                            "m_Rotation": {
+                                "$type": "6|Unity.Mathematics.quaternion, Unity.Mathematics",
+                                "value": {
+                                    "$type": "7|Unity.Mathematics.float4, Unity.Mathematics",
+                                    "x": 0,
+                                    "y": 0,
+                                    "z": 0,
+                                    "w": 1
+                                }
+                            },
+                            "m_Scale": {
+                                "$type": 5,
+                                "x": 1,
+                                "y": 1,
+                                "z": 1
+                            },
+                            "m_Intensity": 1,
+                            "m_ParentMesh": -1,
+                            "m_AnimationIndex": -1
+                        }
+                    ]
+                },
+                "m_AnimationCurves": {
+                    "$id": 19000005,
+                    "$type": "8|System.Collections.Generic.List`1[[Game.Prefabs.EffectSource+AnimationProperties, Game]], mscorlib",
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            }
+        ]
+    },
+    "m_Meshes": {
+        "$id": 19000006,
+        "$type": "9|Game.Prefabs.ObjectMeshInfo[], Game",
+        "$rlength": 1,
+        "$rcontent": [
+{"$id": 17300000,"$type": "10|Game.Prefabs.ObjectMeshInfo, Game","m_Mesh": $fstrref:"CID:a44e5fe5ab9681d803e1708ffebd9c4a","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0}
+]
+    },
+    "m_Circular": false
+}

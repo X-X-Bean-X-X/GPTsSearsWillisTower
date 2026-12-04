@@ -1,0 +1,524 @@
+{
+    "$id": 0,
+    "$type": "0|Game.Prefabs.RenderPrefab, Game",
+    "name": "SWV8_SWOfficeV3_01_1_LOD0_Part1",
+    "active": true,
+    "version": 1,
+    "m_prefabFormat": 0,
+    "components": {
+        "$id": 1,
+        "$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+        "$rlength": 2,
+        "$rcontent": [
+            {
+                "$id": 2,
+                "$type": "2|Game.Prefabs.LodProperties, Game",
+                "name": "LodProperties",
+                "active": true,
+                "m_Bias": 0,
+                "m_ShadowBias": 0,
+                "m_LodMeshes": {
+                    "$id": 3,
+                    "$type": "3|Game.Prefabs.RenderPrefab[], Game",
+                    "$rlength": 2,
+                    "$rcontent": [
+                        $fstrref:"CID:617618ab9f6815c7ebc7c901b321d9b1",
+                        $fstrref:"CID:ace5fbe81197c2465c84e1da830d263e"
+                    ]
+                }
+            },
+            {
+                "$id": 4,
+                "$type": "4|Game.Prefabs.EmissiveProperties, Game",
+                "name": "EmissiveProperties",
+                "active": true,
+                "m_SingleLights": {
+                    "$id": 5,
+                    "$type": "5|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+SingleLightMapping, Game]], mscorlib",
+                    "$rlength": 4,
+                    "$rcontent": [
+                        {
+                            "$id": 6,
+                            "$type": "6|Game.Prefabs.EmissiveProperties+SingleLightMapping, Game",
+                            "previewState": true,
+                            "purpose": 34,
+                            "color": {
+                                "$type": "7|UnityEngine.Color, UnityEngine.CoreModule",
+                                1,
+                                0.83,
+                                0.6,
+                                1
+                            },
+                            "colorOff": {
+                                "$type": 7,
+                                0,
+                                0,
+                                0,
+                                1
+                            },
+                            "intensity": 0.0015,
+                            "luminance": 0,
+                            "responseTime": 0.4,
+                            "animationIndex": 0,
+                            "materialId": 0
+                        },
+                        {
+                            "$id": 7,
+                            "$type": 6,
+                            "previewState": true,
+                            "purpose": 34,
+                            "color": {
+                                "$type": 7,
+                                1,
+                                0.83,
+                                0.6,
+                                1
+                            },
+                            "colorOff": {
+                                "$type": 7,
+                                0,
+                                0,
+                                0,
+                                1
+                            },
+                            "intensity": 0.0015,
+                            "luminance": 0,
+                            "responseTime": 0.4,
+                            "animationIndex": 1,
+                            "materialId": 1
+                        },
+                        {
+                            "$id": 8,
+                            "$type": 6,
+                            "previewState": true,
+                            "purpose": 34,
+                            "color": {
+                                "$type": 7,
+                                1,
+                                0.83,
+                                0.6,
+                                1
+                            },
+                            "colorOff": {
+                                "$type": 7,
+                                0,
+                                0,
+                                0,
+                                1
+                            },
+                            "intensity": 0.0015,
+                            "luminance": 0,
+                            "responseTime": 0.4,
+                            "animationIndex": 2,
+                            "materialId": 2
+                        },
+                        {
+                            "$id": 9,
+                            "$type": 6,
+                            "previewState": true,
+                            "purpose": 34,
+                            "color": {
+                                "$type": 7,
+                                1,
+                                0.83,
+                                0.6,
+                                1
+                            },
+                            "colorOff": {
+                                "$type": 7,
+                                0,
+                                0,
+                                0,
+                                1
+                            },
+                            "intensity": 0.0015,
+                            "luminance": 0,
+                            "responseTime": 0.4,
+                            "animationIndex": 3,
+                            "materialId": 3
+                        }
+                    ]
+                },
+                "m_MultiLights": {
+                    "$id": 10,
+                    "$type": "8|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+MultiLightMapping, Game]], mscorlib",
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "m_AnimationCurves": {
+                    "$id": 11,
+                    "$type": "9|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+AnimationProperties, Game]], mscorlib",
+                    "$rlength": 4,
+                    "$rcontent": [
+                        {
+                            "$id": 12,
+                            "$type": "10|Game.Prefabs.EmissiveProperties+AnimationProperties, Game",
+                            "m_Duration": 300,
+                            "m_Curve": {
+                                "$id": 13,
+                                "$type": "11|UnityEngine.AnimationCurve, UnityEngine.CoreModule",
+                                {
+                                    "$id": 14,
+                                    "$type": "12|UnityEngine.Keyframe[], UnityEngine.CoreModule",
+                                    "$rlength": 6,
+                                    "$rcontent": [
+                                        {
+                                            "$type": "13|UnityEngine.Keyframe, UnityEngine.CoreModule",
+                                            "ver": 1,
+                                            "m_Time": 0,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.533333361,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.566666663,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.933333337,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.966666639,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 1,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        }
+                                    ]
+                                },
+                                2,
+                                2
+                            }
+                        },
+                        {
+                            "$id": 15,
+                            "$type": 10,
+                            "m_Duration": 300,
+                            "m_Curve": {
+                                "$id": 16,
+                                "$type": 11,
+                                {
+                                    "$id": 17,
+                                    "$type": 12,
+                                    "$rlength": 6,
+                                    "$rcontent": [
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.566666663,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.6,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.9444444,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.9777778,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 1,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        }
+                                    ]
+                                },
+                                2,
+                                2
+                            }
+                        },
+                        {
+                            "$id": 18,
+                            "$type": 10,
+                            "m_Duration": 300,
+                            "m_Curve": {
+                                "$id": 19,
+                                "$type": 11,
+                                {
+                                    "$id": 20,
+                                    "$type": 12,
+                                    "$rlength": 6,
+                                    "$rcontent": [
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.222222224,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.25555554,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.955555558,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.98888886,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 1,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        }
+                                    ]
+                                },
+                                2,
+                                2
+                            }
+                        },
+                        {
+                            "$id": 21,
+                            "$type": 10,
+                            "m_Duration": 300,
+                            "m_Curve": {
+                                "$id": 22,
+                                "$type": 11,
+                                {
+                                    "$id": 23,
+                                    "$type": 12,
+                                    "$rlength": 5,
+                                    "$rcontent": [
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.233333334,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.266666681,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 0.966666639,
+                                            "m_Value": 1,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        },
+                                        {
+                                            "$type": 13,
+                                            "ver": 1,
+                                            "m_Time": 1,
+                                            "m_Value": 0,
+                                            "m_InTangent": 0,
+                                            "m_OutTangent": 0,
+                                            "m_WeightedMode": 0,
+                                            "m_InWeight": 0,
+                                            "m_OutWeight": 0
+                                        }
+                                    ]
+                                },
+                                2,
+                                2
+                            }
+                        }
+                    ]
+                },
+                "m_SignalGroupAnimations": {
+                    "$id": 24,
+                    "$type": "14|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+SignalGroupAnimation, Game]], mscorlib",
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            }
+        ]
+    },
+    "m_GeometryAsset": $fstrref:"CID:9cc8302bd7105be750854eb955a37db0",
+    "m_SurfaceAssets": {
+        "$id": 25,
+        "$type": "15|Colossal.IO.AssetDatabase.AssetReference`1[[Colossal.IO.AssetDatabase.SurfaceAsset, Colossal.IO.AssetDatabase, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], Colossal.IO.AssetDatabase",
+        "$rlength": 4,
+        "$rcontent": [
+            $fstrref:"CID:315ec1929ab0a7a955a3e8cf5b1ae3dc",
+            $fstrref:"CID:0a947ead8e6d5584ee12f6759be499e4",
+            $fstrref:"CID:4a72d67dd9b31c60b82130c6c077bc3a",
+            $fstrref:"CID:f6031e8cb35a4691b67eb7186bbbc200"
+        ]
+    },
+    "m_Bounds": {
+        "$type": "16|Colossal.Mathematics.Bounds3, Colossal.Mathematics",
+        "min": {
+            "$type": "17|Unity.Mathematics.float3, Unity.Mathematics",
+            "x": 49.32949,
+            "y": 33.485405,
+            "z": -42.0573273
+        },
+        "max": {
+            "$type": 17,
+            "x": 51.9794922,
+            "y": 63.4826736,
+            "z": 24.1237411
+        }
+    },
+    "m_SurfaceArea": 3755.271,
+    "m_IndexCount": 36180,
+    "m_VertexCount": 24120,
+    "m_MeshCount": 4,
+    "m_IsImpostor": false,
+    "m_ManualVTRequired": false
+}

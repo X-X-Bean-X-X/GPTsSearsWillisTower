@@ -1,0 +1,22 @@
+{"$id": 900002,"$type": "0|Game.Prefabs.RenderPrefab, Game","name": "SWV231SkydeckPhotographicPanels","active": true,"version": 1,"m_prefabFormat": 0,"components": {"$id": 900000,"$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib","$rlength": 1,"$rcontent": [
+{"$id": 7100006,"$type": "2|Game.Prefabs.EmissiveProperties, Game","name": "EmissiveProperties","active": true,"m_SingleLights": {"$id": 7100003,"$type": "3|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+SingleLightMapping, Game]], mscorlib","$rlength": 0,"$rcontent": []},"m_MultiLights": {"$id": 7100004,"$type": "4|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+MultiLightMapping, Game]], mscorlib","$rlength": 3,"$rcontent": [
+{"$id": 7100000,"$type": "5|Game.Prefabs.EmissiveProperties+MultiLightMapping, Game","previewState": true,"purpose": 34,"color": {"$type": "6|UnityEngine.Color, UnityEngine.CoreModule",1.0,0.0,0.0,1.0},"colorOff": {"$type": 6,0.0,0.0,0.0,1.0},"intensity": 0.0016,"luminance": 0,"responseTime": 0,"animationIndex": -1,"layerId": 0},
+{"$id": 7100001,"$type": 5,"previewState": true,"purpose": 34,"color": {"$type": 6,0.0,1.0,0.0,1.0},"colorOff": {"$type": 6,0.0,0.0,0.0,1.0},"intensity": 0.0016,"luminance": 0,"responseTime": 0,"animationIndex": -1,"layerId": 0},
+{"$id": 7100002,"$type": 5,"previewState": true,"purpose": 34,"color": {"$type": 6,0.0,0.0,1.0,1.0},"colorOff": {"$type": 6,0.0,0.0,0.0,1.0},"intensity": 0.0016,"luminance": 0,"responseTime": 0,"animationIndex": -1,"layerId": 0}
+]},"m_AnimationCurves": {"$id": 7100005,"$type": "7|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+AnimationProperties, Game]], mscorlib","$rlength": 0,"$rcontent": []},"m_SignalGroupAnimations": null}
+]},"m_GeometryAsset": $fstrref:"CID:8a5b12daef911f16f58418d14f741ad6","m_SurfaceAssets": {"$id": 900001,"$type": "8|Colossal.IO.AssetDatabase.AssetReference`1[[Colossal.IO.AssetDatabase.SurfaceAsset, Colossal.IO.AssetDatabase, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], Colossal.IO.AssetDatabase","$rlength": 14,"$rcontent": [
+$fstrref:"CID:4188871813ea887d95f203bf0b0950d6",
+$fstrref:"CID:aabfc6cf95567d63e561dcfc6a9f3006",
+$fstrref:"CID:252e0acaf036617bdbd08a7e7c03536f",
+$fstrref:"CID:b1103f6e82e223bf3e67f46bd43fa43c",
+$fstrref:"CID:0e45937c5a3be13945c451aed06fa66a",
+$fstrref:"CID:b30248e2561f4cdab51ae82a939a36ce",
+$fstrref:"CID:7cf077cd7ee73bc8f47648d38d7e2212",
+$fstrref:"CID:0f8146b3da65c62e76aaedafe2697b91",
+$fstrref:"CID:702f1aecdc51af6b97f54b2c5a6c13f4",
+$fstrref:"CID:939e32733c86d3f056784371c8376d6e",
+$fstrref:"CID:2a544fe3f5cd9ff7fc78c3966bb57421",
+$fstrref:"CID:05040878bbb7d2a74072f3d4a0e185a8",
+$fstrref:"CID:72c7c6922669706f6f3a4d33c3ddaf24",
+$fstrref:"CID:2985fc1b99076d584a9016c93be6665b"
+]},"m_Bounds": {"$type": "9|Colossal.Mathematics.Bounds3, Colossal.Mathematics","min": {"$type": "10|Unity.Mathematics.float3, Unity.Mathematics","x": 7.800000190734863,"y": 411.1650085449219,"z": 23.61199951171875},"max": {"$type": 10,"x": 27.149999618530273,"y": 414.3900146484375,"z": 23.61199951171875}},"m_SurfaceArea": 62.40386962890625,"m_IndexCount": 12,"m_VertexCount": 8,"m_MeshCount": 14,"m_IsImpostor": false,"m_ManualVTRequired": false}

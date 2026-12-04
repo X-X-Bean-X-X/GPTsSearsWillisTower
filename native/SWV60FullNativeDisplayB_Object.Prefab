@@ -1,0 +1,94 @@
+{
+
+    "$id": 0,
+
+    "$type": "0|Game.Prefabs.StaticObjectPrefab, Game",
+
+    "name": "SWV60FullNativeDisplayB_Object",
+
+    "active": true,
+
+    "version": 1,
+
+    "m_prefabFormat": 0,
+
+    "components": {
+
+        "$id": 1,
+
+        "$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+
+        "$rlength": 1,
+
+        "$rcontent": [
+{"$id": 5000000,"$type": "2|Game.Prefabs.BuildingEfficiency, Game","name": "BuildingEfficiency","active": true}
+]
+
+    },
+
+    "m_Meshes": {
+
+        "$id": 6,
+
+        "$type": "3|Game.Prefabs.ObjectMeshInfo[], Game",
+
+        "$rlength": 50,
+
+        "$rcontent": [
+{"$id": 130000000,"$type": "4|Game.Prefabs.ObjectMeshInfo, Game","m_Mesh": $fstrref:"CID:f7aeb4e8d30688a4738eeb53fbee6c29","m_Position": {"$type": "5|Unity.Mathematics.float3, Unity.Mathematics","x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": "6|Unity.Mathematics.quaternion, Unity.Mathematics","value": {"$type": "7|Unity.Mathematics.float4, Unity.Mathematics","x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000001,"$type": 4,"m_Mesh": $fstrref:"CID:be00d7d2ade89ef170525e0078689d37","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000002,"$type": 4,"m_Mesh": $fstrref:"CID:bc23c65b244f07d0e655e96e5674afb7","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000003,"$type": 4,"m_Mesh": $fstrref:"CID:f05e9f4823cac9c5e4be05f3e5392877","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000004,"$type": 4,"m_Mesh": $fstrref:"CID:ec059fc906bb1792c7805aa726658e09","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000018,"$type": 4,"m_Mesh": $fstrref:"CID:37db46d787c0136e4db1e043b9cd5cc5","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000019,"$type": 4,"m_Mesh": $fstrref:"CID:3dd14ef786c5e0ca8ddc3eaea57d9566","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000020,"$type": 4,"m_Mesh": $fstrref:"CID:238618540a49f1b2dc5a9e5e1a1ec1b0","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000021,"$type": 4,"m_Mesh": $fstrref:"CID:3761cd24b690acdd235f8320cfe15743","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000022,"$type": 4,"m_Mesh": $fstrref:"CID:8c94b792e3622f61649f5e4709ecf9c2","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000023,"$type": 4,"m_Mesh": $fstrref:"CID:3ec8016cb962408ee06aa0ca24930d53","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000024,"$type": 4,"m_Mesh": $fstrref:"CID:2660ce92740126f3fa9f21228a293049","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000025,"$type": 4,"m_Mesh": $fstrref:"CID:303249fe3751832e1e1d724d17ab3ea9","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000026,"$type": 4,"m_Mesh": $fstrref:"CID:ac9b5523a3971e6db4db54762945e90a","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000027,"$type": 4,"m_Mesh": $fstrref:"CID:226b6ae841fc6012b1eb0270c440de13","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000028,"$type": 4,"m_Mesh": $fstrref:"CID:aa6fe1dacdf3fdaa21b78fe1fb30f10a","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000029,"$type": 4,"m_Mesh": $fstrref:"CID:e469a5e03276ddd367d66791de9f4c59","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000030,"$type": 4,"m_Mesh": $fstrref:"CID:4507f57b814ef2f6054279ecbdb6071b","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000031,"$type": 4,"m_Mesh": $fstrref:"CID:75453de018dec466dddd292f8b58bb02","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000032,"$type": 4,"m_Mesh": $fstrref:"CID:cd4c872fb353377f7694db68b60a86b0","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000033,"$type": 4,"m_Mesh": $fstrref:"CID:3b97ad32ea871a9d309519859a81da78","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000034,"$type": 4,"m_Mesh": $fstrref:"CID:fda8c5cafe002bbc8ab9fee0655c5d1d","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000035,"$type": 4,"m_Mesh": $fstrref:"CID:2a89572e178e1d30b2700e5e2190e6e2","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000036,"$type": 4,"m_Mesh": $fstrref:"CID:628b8b8aece3fd16c8536ccc07a9b2c5","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000037,"$type": 4,"m_Mesh": $fstrref:"CID:36ba92b66e8ac713e370735b3825199e","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000038,"$type": 4,"m_Mesh": $fstrref:"CID:b7c63e029d7159a112e8f79c6280cfc1","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000039,"$type": 4,"m_Mesh": $fstrref:"CID:e83d0cd34aef50d74b5a9f35a13d851b","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000040,"$type": 4,"m_Mesh": $fstrref:"CID:e99a239e989584b1051e0ad5afc2a0ef","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000041,"$type": 4,"m_Mesh": $fstrref:"CID:9f23b775ef04548d2c3d883c88c23bd1","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000042,"$type": 4,"m_Mesh": $fstrref:"CID:e2253d12bc06d62c6c7e4179cb21d676","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000043,"$type": 4,"m_Mesh": $fstrref:"CID:f7b74f9c5127b7d7c6027758bba1d24f","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000044,"$type": 4,"m_Mesh": $fstrref:"CID:e5e8d60aaa292dadccfa79ca12d1f5a3","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000045,"$type": 4,"m_Mesh": $fstrref:"CID:0f0246dc5e09caaa737fec36bdf65e8c","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000046,"$type": 4,"m_Mesh": $fstrref:"CID:587b15def896ade2a42224d4d6805eee","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000047,"$type": 4,"m_Mesh": $fstrref:"CID:12d246e7d4d1e64e0f66f2b695ebee79","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000048,"$type": 4,"m_Mesh": $fstrref:"CID:879ab20c9902b51120427cadf67c0559","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000049,"$type": 4,"m_Mesh": $fstrref:"CID:bc0e0cb160f16484f3f32dd6a0b6a2e0","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000050,"$type": 4,"m_Mesh": $fstrref:"CID:89e000f6922f310d0febcdc3699cbc85","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000069,"$type": 4,"m_Mesh": $fstrref:"CID:264f53336168701507134e11562fdd92","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000070,"$type": 4,"m_Mesh": $fstrref:"CID:bf0e97a73a818aa385724115448a1dc0","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000071,"$type": 4,"m_Mesh": $fstrref:"CID:ed41d323b483f994069db1c93e0bf14a","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000072,"$type": 4,"m_Mesh": $fstrref:"CID:dd278305289617e0adc38a1aba5d5a9b","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000073,"$type": 4,"m_Mesh": $fstrref:"CID:93e43ec87df34b4c2b5fe09e0915fcfe","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000074,"$type": 4,"m_Mesh": $fstrref:"CID:4c96ddaa1075f9889a833bebe401eb13","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000082,"$type": 4,"m_Mesh": $fstrref:"CID:316143b0fe83110b4c3240c4b73c4235","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000083,"$type": 4,"m_Mesh": $fstrref:"CID:e013ebbe88e9d34d69921bb243fefb69","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000084,"$type": 4,"m_Mesh": $fstrref:"CID:1211d0ad70b5e5f6ed9d0d506569a200","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000085,"$type": 4,"m_Mesh": $fstrref:"CID:51ae2c8eb836c03c077073866c0d38c0","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 130000086,"$type": 4,"m_Mesh": $fstrref:"CID:0888878b58d7b8b43760d29fa8029697","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0},
+{"$id": 2000040,"$type": 4,"m_Mesh": $fstrref:"CID:53af9e1bdc1f308259f30ee5d04689f0","m_Position": {"$type": 5,"x": 0.0,"y": 0.0,"z": 0.0},"m_Rotation": {"$type": 6,"value": {"$type": 7,"x": 0.0,"y": 0.0,"z": 0.0,"w": 1.0}},"m_RequireState": 0}
+]
+
+    },
+
+    "m_Circular": false
+
+}

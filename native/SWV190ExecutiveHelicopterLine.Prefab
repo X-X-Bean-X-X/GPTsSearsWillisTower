@@ -1,0 +1,76 @@
+{
+    "$id": 0,
+    "$type": "0|Game.Prefabs.TransportLinePrefab, Game",
+    "name": "GPT's Sears | Willis Tower - Executive Helicopter Line",
+    "active": true,
+    "version": 1,
+    "m_prefabFormat": 0,
+    "components": {
+        "$id": 1,
+        "$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+        "$rlength": 3,
+        "$rcontent": [
+{
+                "$id": 2,
+                "$type": "2|Game.Prefabs.ServiceObject, Game",
+                "name": "ServiceObject",
+                "active": true,
+                "m_Service": $fstrref:"UnityGUID:29c94efd3e9d25d4fae82711a36cc753"
+            },
+{
+                "$id": 3,
+                "$type": "3|Game.Prefabs.UIObject, Game",
+                "name": "UIObject",
+                "active": true,
+                "m_Group": $fstrref:"UnityGUID:34453e018d24e604c959e2dff11dded1",
+                "m_Priority": 300,
+                "m_Icon": "Media/Game/Icons/PassengerAirplaneLine.svg",
+                "m_IsDebugObject": false
+            },
+{
+                "$id": 4,
+                "$type": "4|Game.Prefabs.DefaultPolicies, Game",
+                "name": "DefaultPolicies",
+                "active": true,
+                "m_Policies": {
+                    "$id": 5,
+                    "$type": "5|Game.Prefabs.DefaultPolicyInfo[], Game",
+                    "$rlength": 1,
+                    "$rcontent": [
+                        {
+                            "$id": 6,
+                            "$type": "6|Game.Prefabs.DefaultPolicyInfo, Game",
+                            "m_Policy": $fstrref:"UnityGUID:2b1216ce5d84a6042ae388f095103d89"
+                        }
+                    ]
+                }
+            }
+]
+    },
+    "m_Material": $fstrref:"UnityObjectsMap:e5cdfa78ad548d548a4c7ed9246e3b16",
+    "m_Width": 4,
+    "m_SegmentLength": 64,
+    "m_Color": {
+        "$type": "7|UnityEngine.Color, UnityEngine.CoreModule",
+        0.8113208,
+        0.264061958,
+        0.7381724,
+        1
+    },
+    "m_LocaleID": "Assets.ROUTE_NAME",
+    "m_AccessConnectionType": 2,
+    "m_RouteConnectionType": 1,
+    "m_AccessTrackType": 0,
+    "m_RouteTrackType": 0,
+    "m_AccessRoadType": 0,
+    "m_RouteRoadType": 4,
+    "m_TransportType": 6,
+    "m_DefaultVehicleInterval": 180,
+    "m_DefaultUnbunchingFactor": 0.75,
+    "m_StopDuration": 30,
+    "m_SizeClass": 0,
+    "m_PassengerTransport": true,
+    "m_CargoTransport": false,
+    "m_PathfindPrefab": $fstrref:"UnityGUID:2ad17edd8f9e49b4fbf5044157e07eb0",
+    "m_VehicleNotification": $fstrref:"UnityGUID:b2b9e13d67443a341af3db9e2de7264d"
+}

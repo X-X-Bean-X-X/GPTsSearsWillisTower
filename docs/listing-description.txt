@@ -1,0 +1,25 @@
+GPT's Sears | Willis Tower by X_Bean_X — WIP
+
+This is an ongoing Chicago GPT project and is definitely a WORK IN PROGRESS (WIP).
+Comments, suggestions and reports of bugs you find are welcome. Please post them at the forum link below so we can track them together.
+
+A detailed Sears | Willis Tower complex with furnished public interiors, rooftop gardens, animated billboards, selectable upgrades and custom upgrade artwork.
+
+Skydeck and The Ledge and Photos provide native upper-floor leisure destinations. Controlled tests have confirmed that existing Cims can travel upstairs, arrive and use these destinations. The figures posed inside three Ledge glass boxes are decorative.
+
+REQUIREMENTS
+Anarchy is required for the tested upgrade workflow. This is a native asset package; it contains no subscriber companion DLL. The final dependency list will be taken from the Editor sharing workflow and verified against the release package.
+
+WIP LIMITATIONS
+Automatic creation of the eleven Galleria shop businesses, hotel and Morton's business operation, live photography, spontaneous upper-floor visitor volume, garage deliveries and tourist-bus boarding are not verified working features of this release. Paid observation tickets are not implemented. The observation-level restaurant is on hold. Furnished rooms, signs, props, icons and upgrade buttons do not by themselves prove business activity or transactions.
+
+The tourist-bus stop still needs a suitable bus route. Service operation depends on city demand, staffing and road access. Read the release test report for the scope of each verified feature.
+
+SUPPORT AND PROJECT LINKS
+Ko-fi: https://ko-fi.com/x_bean_x
+GitHub: [Verified repository link will be added before publication]
+Forum / comments, suggestions and bug reports: [Forum link requested]
+
+Please include your game version, relevant mods, reproduction steps and a screenshot or log excerpt when reporting a bug. Do not post passwords, account tokens or private information.
+
+Release candidate: R72. Tested game build: Cities: Skylines II 1.7.0f1. This description is a publication draft until the release checks and links are complete.
