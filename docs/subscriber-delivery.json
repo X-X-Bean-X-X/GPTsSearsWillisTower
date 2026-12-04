@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T01:55:34.394727-06:00",
+  "updatedAt": "2026-12-04T02:19:36.849590-06:00",
   "publicModId": "170634",
   "publicDownloadSHA256": "486736f6608601420e5997f47a95a6ce82a5b1ff0c4fbe7770dbe8ba46e93e2c",
   "coldPackageLoaded": true,
   "freshBasePlacementPassed": true,
   "publicSource": "Native Paradox Mods cache: pdx_mods/170634_1/GPTs Sears - Willis Tower WIP 0.1.72.cok",
   "publicRootEntity": [
-    148821,
+    89048,
     11
   ],
   "unresolvedBuildingReferences": 0,
@@ -19,14 +19,43 @@
     "publishedIDResolves": true,
     "sourceSaveUnchanged": true
   },
-  "publicUpgradePersistencePassed": false,
-  "publicSaveReloadPassed": false,
+  "publicUpgradePersistencePassed": true,
+  "publicSaveReloadPassed": true,
   "publicSkydeckPreviewCrash": {
     "occurred": true,
     "after": "Native SelectUpgrade prepared the Skydeck preview; the purchase apply command was never sent",
-    "cause": "Not isolated; native crash log contains no usable managed stack",
+    "cause": "Not isolated. One native preview crash occurred after the authoring-driver placement; the normal-reload retry bought both upgrades and saved/reloaded successfully. This does not establish a universal crash fix.",
     "transitPlannerLoaded": false,
-    "originalSavesOverwritten": false
+    "originalSavesOverwritten": false,
+    "reproducedAfterNormalReload": false,
+    "subsequentNativePurchasesAndReloadPassed": true
   },
-  "forumURL": null
+  "forumURL": null,
+  "publicUpgradePurchasesPassed": true,
+  "upgrades": [
+    {
+      "entity": [
+        1667005,
+        3
+      ],
+      "name": "GPT's Sears | Willis Tower - Ledge & Photos",
+      "cid": "b16d5ad9d6c7a3289a7f2a6a064f63eb",
+      "sourceMod": "170634"
+    },
+    {
+      "entity": [
+        1667006,
+        3
+      ],
+      "name": "GPT's Sears | Willis Tower - Skydeck",
+      "cid": "0d54e775313037a2d605385c672329ad",
+      "sourceMod": "170634"
+    }
+  ],
+  "upgradeCount": 2,
+  "upgradeLabelsResolved": 22,
+  "publicTestSave": "Sears Willis Public WIP Test 0.1.72",
+  "publicTestSaveSHA256": "e3a5d0a12e583b303ae412866c3d9b4fe8170f62a5e959671fc558c397a2f971",
+  "originalSavePreserved": true,
+  "testScope": "Purchase and persistence in a clean stock-map test. Not a new public-build visitor-volume, road-access, meal, photo or revenue test."
 }

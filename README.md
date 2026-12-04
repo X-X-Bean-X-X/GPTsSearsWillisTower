@@ -1,4 +1,4 @@
-# GPT's Sears | Willis Tower — WIP
+# GPT's Sears | Willis Tower â€” WIP
 
 Creator: **X_Bean_X**. This is an ongoing Chicago GPT project and is definitely a **work in progress**.
 
@@ -29,7 +29,7 @@ Existing Cims have passed controlled native tests of upstairs arrival and leisur
 
 The observation-level restaurant is on hold. The final test report accompanies the release; appearance and placement checks are separate from business operation.
 
-The public subscriber package and fresh base placement have been verified. Older local development saves use a different native prefab namespace and do not automatically convert to the published asset. A subsequent public Skydeck purchase-preview test crashed before application; its cause and public upgrade/save persistence are still under investigation. See the current [subscriber verification record](docs/subscriber-delivery.json).
+The public subscriber package, fresh base placement, Skydeck/Ledge purchases and save/reload persistence have been verified. Older local development saves use a different native prefab namespace and do not automatically convert to the published asset. One initial native purchase-preview test crashed; it did not repeat after normal reload, but its cause remains unidentified. See the current [subscriber verification record](docs/subscriber-delivery.json).
 
 ## Links
 
