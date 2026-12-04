@@ -1,4 +1,4 @@
-GPT's Sears | Willis Tower by X_Bean_X — WIP
+GPT's Sears | Willis Tower by X_Bean_X â€” WIP
 
 This is an ongoing Chicago GPT project and is definitely a WORK IN PROGRESS (WIP).
 Comments, suggestions and reports of bugs you find are welcome. Please post them at the forum link below so we can track them together.
@@ -17,8 +17,8 @@ The tourist-bus stop still needs a suitable bus route. Service operation depends
 
 SUPPORT AND PROJECT LINKS
 Ko-fi: https://ko-fi.com/x_bean_x
-GitHub: [Verified repository link will be added before publication]
-Forum / comments, suggestions and bug reports: [Forum link requested]
+GitHub: https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower
+Forum / comments, suggestions and bug reports: Use the forum link below this listing.
 
 Please include your game version, relevant mods, reproduction steps and a screenshot or log excerpt when reporting a bug. Do not post passwords, account tokens or private information.
 
