@@ -1,0 +1,32 @@
+{
+  "updatedAt": "2026-12-04T01:55:34.394727-06:00",
+  "publicModId": "170634",
+  "publicDownloadSHA256": "486736f6608601420e5997f47a95a6ce82a5b1ff0c4fbe7770dbe8ba46e93e2c",
+  "coldPackageLoaded": true,
+  "freshBasePlacementPassed": true,
+  "publicSource": "Native Paradox Mods cache: pdx_mods/170634_1/GPTs Sears - Willis Tower WIP 0.1.72.cok",
+  "publicRootEntity": [
+    148821,
+    11
+  ],
+  "unresolvedBuildingReferences": 0,
+  "developmentSaveMigration": {
+    "passed": false,
+    "reason": "Native PrefabID uses the published mod platform ID hash instead of the local asset CID",
+    "old": "BuildingPrefab:GPT's Sears | Willis Tower (a35421977826c1b2999c61a80899741e)",
+    "published": "BuildingPrefab:GPT's Sears | Willis Tower (9061fdcf9b9dfa7367c9ca95ae3f48d6)",
+    "localIDResolves": false,
+    "publishedIDResolves": true,
+    "sourceSaveUnchanged": true
+  },
+  "publicUpgradePersistencePassed": false,
+  "publicSaveReloadPassed": false,
+  "publicSkydeckPreviewCrash": {
+    "occurred": true,
+    "after": "Native SelectUpgrade prepared the Skydeck preview; the purchase apply command was never sent",
+    "cause": "Not isolated; native crash log contains no usable managed stack",
+    "transitPlannerLoaded": false,
+    "originalSavesOverwritten": false
+  },
+  "forumURL": null
+}

@@ -57,3 +57,11 @@ This project is definitely a **WORK IN PROGRESS**. Comments, suggestions, and bu
 Support: https://ko-fi.com/x_bean_x
 
 Source: https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower
+
+## Public subscriber verification update — 2026-12-04
+
+- Public WIP listing, X_Bean_X identity, public visibility, required Anarchy dependency, dedicated Ko-fi/GitHub links and matching native subscriber download were verified.
+- A cold process loaded the public package. A fresh native placement in a clean stock-map test produced exactly one tower and zero unresolved Building prefab references.
+- Existing development saves use local PrefabIDs. CS2 derives a different PrefabID namespace from the published mod ID. Those old local references do not automatically resolve to the public package; no automatic migration is claimed. The original development save was not overwritten.
+- The subsequent native Skydeck purchase-preview test crashed before purchase application. The native crash log has no usable managed stack. The cause has not been attributed to the asset, a mod or the authoring driver. Transit Planner was disabled. Public upgrade persistence and public save/reload remain unverified.
+- No generated forum URL has been returned by Paradox. The listing's requested feedback invitation remains, but a working forum destination has not yet been verified.

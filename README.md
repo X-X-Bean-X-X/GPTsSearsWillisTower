@@ -29,6 +29,8 @@ Existing Cims have passed controlled native tests of upstairs arrival and leisur
 
 The observation-level restaurant is on hold. The final test report accompanies the release; appearance and placement checks are separate from business operation.
 
+The public subscriber package and fresh base placement have been verified. Older local development saves use a different native prefab namespace and do not automatically convert to the published asset. A subsequent public Skydeck purchase-preview test crashed before application; its cause and public upgrade/save persistence are still under investigation. See the current [subscriber verification record](docs/subscriber-delivery.json).
+
 ## Links
 
 - [Support on Ko-fi](https://ko-fi.com/x_bean_x)
