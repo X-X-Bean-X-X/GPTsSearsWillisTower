@@ -1,0 +1,15 @@
+{
+  "version": "0.4.10",
+  "assemblyVersion": "0.4.10.0",
+  "creator": "X_Bean_X",
+  "runtimeFiles": {
+    "GPTSearsDiningFixedPlacement.dll": "522d98643c1ba3861e8ea97938b8e9a1c93f9902f3f0e363d567faef6f9c55ee",
+    "0Harmony.dll": "0de0118c8f1d4408de389ca33b46d2ff7778f3a8541b430cae729ec913d899c7",
+    "0Harmony-LICENSE.txt": "407ddd98200c9f17f49942b5a7791e288a2bd553b59bf2f462db87dbb21c50bc"
+  },
+  "archive": "GPTsSearsWillisTower-VenueFixedPlacement-0.4.10.zip",
+  "archiveSHA256": "35432177747f4741a64b99c49424e0e02cd73f3cae44f4b7256f3a38a251d4b5",
+  "matchesTestedRuntime": true,
+  "publication": false,
+  "publicListingId": null
+}

@@ -1,0 +1,182 @@
+{
+
+    "$id": 0,
+
+    "$type": "0|Game.Prefabs.RenderPrefab, Game",
+
+    "name": "SWNativeV4_SWV3Catalog",
+
+    "active": true,
+
+    "version": 1,
+
+    "m_prefabFormat": 0,
+
+    "components": {
+
+        "$id": 1,
+
+        "$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+
+        "$rlength": 1,
+
+        "$rcontent": [
+
+            {
+
+                "$id": 2,
+
+                "$type": "2|Game.Prefabs.EmissiveProperties, Game",
+
+                "name": "EmissiveProperties",
+
+                "active": true,
+
+                "m_SingleLights": {
+
+                    "$id": 3,
+
+                    "$type": "3|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+SingleLightMapping, Game]], mscorlib",
+
+                    "$rlength": 1,
+
+                    "$rcontent": [
+
+                        {
+
+                            "$id": 4,
+
+                            "$type": "4|Game.Prefabs.EmissiveProperties+SingleLightMapping, Game",
+
+                            "previewState": true,
+
+                            "purpose": 34,
+
+                            "color": {
+
+                                "$type": "5|UnityEngine.Color, UnityEngine.CoreModule",
+
+                                1,
+
+                                0.84,
+
+                                0.64,
+
+                                1
+
+                            },
+
+                            "colorOff": {
+
+                                "$type": 5,
+
+                                0,
+
+                                0,
+
+                                0,
+
+                                1
+
+                            },
+
+                            "intensity": 0.002,
+
+                            "luminance": 0,
+
+                            "responseTime": 0.6,
+
+                            "animationIndex": -1,
+
+                            "materialId": 7
+
+                        }
+
+                    ]
+
+                },
+
+                "m_MultiLights": null,
+
+                "m_AnimationCurves": null,
+
+                "m_SignalGroupAnimations": null
+
+            }
+
+        ]
+
+    },
+
+    "m_GeometryAsset": $fstrref:"CID:693968f20e87584c3828fe17362e0d19",
+
+    "m_SurfaceAssets": {
+
+        "$id": 5,
+
+        "$type": "6|Colossal.IO.AssetDatabase.AssetReference`1[[Colossal.IO.AssetDatabase.SurfaceAsset, Colossal.IO.AssetDatabase, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], Colossal.IO.AssetDatabase",
+
+        "$rlength": 14,
+
+        "$rcontent": [
+$fstrref:"CID:1dae70ebedc2e6b403ea1d52964f933a",
+$fstrref:"CID:654fa3ca1fffb5a7fc1e7cd67647d27b",
+$fstrref:"CID:9ea52a3ea12d278d6456c7cd9177d3ff",
+$fstrref:"CID:6d073ce360efabb9099387b7043789c0",
+$fstrref:"CID:676cecae2511a73aec0d53994bf78acc",
+$fstrref:"CID:3e71bb6b69f3b30f4212890bd5aeb140",
+$fstrref:"CID:30ec242c1ded60d65d81ac52cd3b6100",
+$fstrref:"CID:ce7a6d193f84237ca50e258f89e75392",
+$fstrref:"CID:63c595f02ee851c6f51a20fdb17f2b65",
+$fstrref:"CID:dc4a47fcec8f7841f2b97e2a3c147436",
+$fstrref:"CID:3b116253c89c91dfe356fa0040ebeb6f",
+$fstrref:"CID:a3d5d41fefb0a0f3cc95177c717f8138",
+$fstrref:"CID:7d640a539e2cbfb3b0f2c7150a3c32e9",
+$fstrref:"CID:8392df72f77cafb2c0aa9c80bb8d5bc1"
+]
+
+    },
+
+    "m_Bounds": {
+
+        "$type": "7|Colossal.Mathematics.Bounds3, Colossal.Mathematics",
+
+        "min": {
+
+            "$type": "8|Unity.Mathematics.float3, Unity.Mathematics",
+
+            "x": -61.687171936035156,
+
+            "y": 0.0,
+
+            "z": -53.44664764404297
+
+        },
+
+        "max": {
+
+            "$type": 8,
+
+            "x": 63.3479118347168,
+
+            "y": 20.149927139282227,
+
+            "z": 52.5136604309082
+
+        }
+
+    },
+
+    "m_SurfaceArea": 68873.48552703857,
+
+    "m_IndexCount": 103251,
+
+    "m_VertexCount": 70042,
+
+    "m_MeshCount": 14,
+
+    "m_IsImpostor": false,
+
+    "m_ManualVTRequired": false
+
+}

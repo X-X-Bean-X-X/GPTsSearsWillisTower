@@ -1,0 +1,48 @@
+{
+    "$id": 0,
+    "$type": "0|Game.Prefabs.RenderPrefab, Game",
+    "name": "SWNativeV4_GPT_s_Sears___Willis_Tower___WillisTower_Mesh_V3",
+    "active": true,
+    "version": 1,
+    "m_prefabFormat": 0,
+    "components": {
+        "$id": 1,
+        "$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+        "$rlength": 1,
+        "$rcontent": [
+            {
+                "$id": 2,
+                "$type": "2|Game.Prefabs.LodProperties, Game",
+                "name": "LodProperties",
+                "active": true,
+                "m_Bias": 0,
+                "m_ShadowBias": 0,
+                "m_LodMeshes": {
+                    "$id": 3,
+                    "$type": "3|Game.Prefabs.RenderPrefab[], Game",
+                    "$rlength": 2,
+                    "$rcontent": [
+                        $fstrref:"CID:a89fa3794a7f9e6ba851f514ac28a1f6",
+                        $fstrref:"CID:59656f74062caab09fbdbf60fe781758"
+                    ]
+                }
+            }
+        ]
+    },
+    "m_GeometryAsset": $fstrref:"CID:cfc3e057b0854385806919bdba99b7fb",
+    "m_SurfaceAssets": {
+        "$id": 4,
+        "$type": "4|Colossal.IO.AssetDatabase.AssetReference`1[[Colossal.IO.AssetDatabase.SurfaceAsset, Colossal.IO.AssetDatabase, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], Colossal.IO.AssetDatabase",
+        "$rlength": 1,
+        "$rcontent": [
+            $fstrref:"CID:f653477f3b6a58c1d7389d0c70818eb2"
+        ]
+    },
+    "m_Bounds": {"$type": "5|Colossal.Mathematics.Bounds3, Colossal.Mathematics","min": {"$type": "6|Unity.Mathematics.float3, Unity.Mathematics","x": -17.21337890625,"y": -1.9097933545708656e-06,"z": -43.693359375},"max": {"$type": 6,"x": 52.1728515625,"y": 527.40625,"z": 25.68896484375}},
+    "m_SurfaceArea": 99350.78125,
+    "m_IndexCount": 459603,
+    "m_VertexCount": 322215,
+    "m_MeshCount": 1,
+    "m_IsImpostor": false,
+    "m_ManualVTRequired": false
+}

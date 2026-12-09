@@ -1,0 +1,101 @@
+{
+
+    "$id": 0,
+
+    "$type": "0|Game.Prefabs.RenderPrefab, Game",
+
+    "name": "SWNativeV4_SWV3CatalogGardens",
+
+    "active": true,
+
+    "version": 1,
+
+    "m_prefabFormat": 0,
+
+    "components": {
+
+        "$id": 1,
+
+        "$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib",
+
+        "$rlength": 0,
+
+        "$rcontent": [
+
+        ]
+
+    },
+
+    "m_GeometryAsset": $fstrref:"CID:16d5369c65b5af2eb8f5da281bc20b15",
+
+    "m_SurfaceAssets": {
+
+        "$id": 2,
+
+        "$type": "2|Colossal.IO.AssetDatabase.AssetReference`1[[Colossal.IO.AssetDatabase.SurfaceAsset, Colossal.IO.AssetDatabase, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], Colossal.IO.AssetDatabase",
+
+        "$rlength": 15,
+
+        "$rcontent": [
+$fstrref:"CID:1dae70ebedc2e6b403ea1d52964f933a",
+$fstrref:"CID:654fa3ca1fffb5a7fc1e7cd67647d27b",
+$fstrref:"CID:9ea52a3ea12d278d6456c7cd9177d3ff",
+$fstrref:"CID:d21599514450547e1382308a788067ec",
+$fstrref:"CID:a60e8ec1b055324ae42dbc1db0ab8539",
+$fstrref:"CID:8392df72f77cafb2c0aa9c80bb8d5bc1",
+$fstrref:"CID:72d73418a9f19e82f4a5bcdedfda2474",
+$fstrref:"CID:ce7a6d193f84237ca50e258f89e75392",
+$fstrref:"CID:63c595f02ee851c6f51a20fdb17f2b65",
+$fstrref:"CID:dc4a47fcec8f7841f2b97e2a3c147436",
+$fstrref:"CID:3b116253c89c91dfe356fa0040ebeb6f",
+$fstrref:"CID:a3d5d41fefb0a0f3cc95177c717f8138",
+$fstrref:"CID:86c7b2ea54384e18c5e0294a58d7e0d3",
+$fstrref:"CID:3d97b85d4fd9eaa3f098ab9d614e04c4",
+$fstrref:"CID:f1bfd45860a348f391dd6d9a6556ef41"
+]
+
+    },
+
+    "m_Bounds": {
+
+        "$type": "3|Colossal.Mathematics.Bounds3, Colossal.Mathematics",
+
+        "min": {
+
+            "$type": "4|Unity.Mathematics.float3, Unity.Mathematics",
+
+            "x": -55.150001525878906,
+
+            "y": 10.050000190734863,
+
+            "z": -47.349998474121094
+
+        },
+
+        "max": {
+
+            "$type": 4,
+
+            "x": 57.20000076293945,
+
+            "y": 16.06999969482422,
+
+            "z": 48.25
+
+        }
+
+    },
+
+    "m_SurfaceArea": 6878.117736816406,
+
+    "m_IndexCount": 15456,
+
+    "m_VertexCount": 12588,
+
+    "m_MeshCount": 15,
+
+    "m_IsImpostor": false,
+
+    "m_ManualVTRequired": false
+
+}

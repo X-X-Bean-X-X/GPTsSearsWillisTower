@@ -1,0 +1,13 @@
+{"$id": 900002,"$type": "0|Game.Prefabs.RenderPrefab, Game","name": "SWV173GalleryAdamsEntrance","active": true,"version": 1,"m_prefabFormat": 0,"components": {"$id": 900000,"$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib","$rlength": 0,"$rcontent": []},"m_GeometryAsset": $fstrref:"CID:1b885bd1c0c4892b8ef4f933b1105fee","m_SurfaceAssets": {"$id": 900001,"$type": "2|Colossal.IO.AssetDatabase.AssetReference`1[[Colossal.IO.AssetDatabase.SurfaceAsset, Colossal.IO.AssetDatabase, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], Colossal.IO.AssetDatabase","$rlength": 11,"$rcontent": [
+$fstrref:"CID:1dae70ebedc2e6b403ea1d52964f933a",
+$fstrref:"CID:654fa3ca1fffb5a7fc1e7cd67647d27b",
+$fstrref:"CID:6d073ce360efabb9099387b7043789c0",
+$fstrref:"CID:8ad5f45124425fc7b2bb40cb757480cd",
+$fstrref:"CID:dff60bfe89aa8019977e14c24f325afe",
+$fstrref:"CID:935e837e3207f0643a9ff84c8782b4c4",
+$fstrref:"CID:55b8b82cf87b6adeffb604047e808cb9",
+$fstrref:"CID:c52faa6a04f34668485f7786bf5cac1a",
+$fstrref:"CID:9bff4bdf9b9a5aed200eedfd18793479",
+$fstrref:"CID:636ecb6b1c159eea81c6e673b66f42d4",
+$fstrref:"CID:9ea52a3ea12d278d6456c7cd9177d3ff"
+]},"m_Bounds": {"$type": "3|Colossal.Mathematics.Bounds3, Colossal.Mathematics","min": {"$type": "4|Unity.Mathematics.float3, Unity.Mathematics","x": 23.200000762939453,"y": -4.420000076293945,"z": 0.15299999713897705},"max": {"$type": 4,"x": 57.584999084472656,"y": 6.059999942779541,"z": 9.0}},"m_SurfaceArea": 3449.1363940238953,"m_IndexCount": 26307,"m_VertexCount": 17959,"m_MeshCount": 11,"m_IsImpostor": false,"m_ManualVTRequired": false}

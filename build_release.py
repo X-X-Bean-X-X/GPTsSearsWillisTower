@@ -1,4 +1,4 @@
-"""Rebuild the native WIP asset package from the tracked native source files."""
+"""Rebuild the native asset package from the tracked native source files."""
 from pathlib import Path
 import base64
 import hashlib
@@ -12,8 +12,8 @@ output.parent.mkdir(exist_ok=True)
 with zipfile.ZipFile(output, 'w', compression=zipfile.ZIP_STORED) as archive:
     archive.comment = base64.b64decode(manifest['comment'])
     for item in manifest['members']:
-        path = root / 'native' / item['name']
-        assert path.resolve().is_relative_to((root / 'native').resolve())
+        path = root / manifest.get('source_directory', 'native') / item['name']
+        assert path.resolve().is_relative_to((root / manifest.get('source_directory', 'native')).resolve())
         blob = path.read_bytes()
         assert hashlib.sha256(blob).hexdigest() == item['sha256'], item['name']
         entry = zipfile.ZipInfo(item['name'], tuple(item['date_time']))

@@ -1,25 +1,34 @@
-GPT's Sears | Willis Tower by X_Bean_X - WIP
+GPT's Sears | Willis Tower
+by X_Bean_X · Version 1.420.72
 
-This is an ongoing Chicago GPT project and is definitely a WORK IN PROGRESS (WIP).
-Comments, suggestions and reports of bugs you find are welcome. Please post them at the forum link below so we can track them together.
+A Chicago landmark, from the bundled-tube skyline to the furnished podium and observation level. Place one tower, then choose its optional destinations and services through the building's upgrade panel.
 
-A detailed Sears | Willis Tower complex with furnished public interiors, rooftop gardens, animated billboards, selectable upgrades and custom upgrade artwork.
+EXPLORE THE COMPLEX
+• Glass Jackson Boulevard atrium, public lobby, modern artwork and landscaped roof terraces.
+• Skyline Galleria with eleven operating shops, Grand Utopia Hotel and Morton's Steakhouse.
+• Franklin Food Court, Skydeck, The Ledge & Photos, and observation-level dining.
+• Underground parking with an authored private driveway and ramp.
+• Optional civic/service upgrades and a firefighting helipad.
+• Three native nighttime window-light patterns and detailed architectural lighting.
+• Both Jackson displays retain all nine videos, using optimized native 5 fps playback. No separate video or lighting mod is required.
 
-Skydeck and The Ledge and Photos provide native upper-floor leisure destinations. Controlled tests have confirmed that existing Cims can travel upstairs, arrive and use these destinations. The figures posed inside three Ledge glass boxes are decorative.
+REQUIREMENTS AND PLACEMENT
+Anarchy and GPT's Sears | Willis Tower - Venue Fixed Placement 0.4.10 are required for the supported workflow. Keep the companion enabled when placing and loading the tower. The listing's dependencies should install them with the asset.
 
-REQUIREMENTS
-Anarchy is required for the tested upgrade workflow. This is a native asset package; it contains no subscriber companion DLL. Required dependency: Anarchy (Paradox Mods 74604). Other DLC-dependent features require their corresponding owned game content.
+Use the Signature Buildings entry. Position the tower before buying upgrades; the owned venues belong at their authored locations and are not separate buildings to plop. Provide a suitable site, road and pedestrian connections, power, water and sewage. Exact public-road attachments depend on the map and placement. Optional services and businesses need their normal workers, goods, customers and city demand.
 
-WIP LIMITATIONS
-Automatic creation of the eleven Galleria shop businesses, hotel and Morton's business operation, live photography, spontaneous upper-floor visitor volume, garage deliveries and tourist-bus boarding are not verified working features of this release. Paid observation tickets are not implemented. The observation-level restaurant is on hold. Furnished rooms, signs, props, icons and upgrade buttons do not by themselves prove business activity or transactions.
+The Jackson roadside shelter needs an ordinary city bus route and depot. The asset does not install a bus route or a tower-owned shuttle depot. Some people shown in the modeled photo areas are decorative props.
 
-The tourist-bus stop still needs a suitable bus route. Service operation depends on city demand, staffing and road access. Read the release test report for the scope of each verified feature.
+This is a NEW listing. The older WIP remains available. Enable only one Sears | Willis Tower package in a playset; the versions share stable building identities to preserve the authored upgrade/companion relationships.
 
-SUPPORT AND PROJECT LINKS
+PERFORMANCE AND COMPATIBILITY
+The nine-video 5 fps version reduced median native render-callback intervals by about 57% in matched paused/normal/maximum-speed Jackson close-ups on the test PC. Results depend on view, hardware, graphics settings, city and other mods; this is not a guaranteed frame rate. Video playback rate is separate from game FPS.
+
+Reviewed on Windows, Cities: Skylines II1.7.0f1 (1452.d68f). The companion verifies the reviewed game assembly and declines to activate after an unreviewed game update. Final QA used Write Everywhere disabled; compatibility with Write Everywhere is not certified. Source, build instructions, validation scope and limitations are on GitHub.
+
+SUPPORT AND PROJECT
 Ko-fi: https://ko-fi.com/x_bean_x
 GitHub: https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower
-Forum / comments, suggestions and bug reports: Use the forum link below this listing.
+Discussion: https://forum.paradoxplaza.com/forum/threads/gpts-sears-willis-tower.1953167/
 
-Please include your game version, relevant mods, reproduction steps and a screenshot or log excerpt when reporting a bug. Do not post passwords, account tokens or private information.
-
-WIP version: 0.1.72 (native content R72). Tested game build: Cities: Skylines II 1.7.0f1. See the public release report for verified scope and remaining work.
+AI-assisted development, custom artwork and promotional cover composition. Gallery photographs are actual in-game captures. No endorsement by the depicted building, businesses, Colossal Order or Paradox Interactive is implied.

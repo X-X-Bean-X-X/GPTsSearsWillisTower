@@ -1,0 +1,9 @@
+1.420.72 — First completed release listing
+
+Combines the tower, furnished podium and observation-level spaces, optional venues and civic upgrades in one building to place. Includes the approved square cover and detailed nighttime Signature Buildings icon.
+
+Promotes the reviewed native 5 fps LCD implementation: all nine videos remain on both screens with the same independent playlist ordering and925-second cycle. The change reduces each display from5194 to1764 animation bones while preserving the existing textures, materials and housing. Separate matched paused/1×/4× close-up median callback intervals improved from119.10/120.63/120.53ms to51.40/52.00/52.36ms on the test PC.
+
+Carries forward the tested garage geometry/marker repairs, fixed owned venue placement, operating hotel/restaurant/shop profiles, civic-service corrections, lighting, artwork and final icon. The required venue companion is0.4.10.0 with bundled Harmony 2.2.2 and its MIT license.
+
+Published as a new item at the user's request. The old WIP listing is retained; use one tower package per playset. Public listing, dependency and downloadable-package verification are recorded separately when completed.

@@ -1,0 +1,148 @@
+{"$id": 900002,"$type": "0|Game.Prefabs.RenderPrefab, Game","name": "SWV116ScreenBUserChunk45Frames","active": true,"version": 1,"m_prefabFormat": 0,"components": {"$id": 900000,"$type": "1|System.Collections.Generic.List`1[[Game.Prefabs.ComponentBase, Game]], mscorlib","$rlength": 2,"$rcontent": [{"$id": 100109,"$type": "2|Game.Prefabs.ProceduralAnimationProperties, Game","name": "ProceduralAnimationProperties","active": true,"m_Bones": {"$id": 100107,"$type": "3|Game.Prefabs.ProceduralAnimationProperties+BoneInfo[], Game","$rlength": 36,"$rcontent": [
+{"$id": 100000,"$type": "4|Game.Prefabs.ProceduralAnimationProperties+BoneInfo, Game","name": "SWV59ScreenAChunk12TimelineBone0","position": {"$type": "5|UnityEngine.Vector3, UnityEngine.CoreModule",0.04,0.0,0.0},"rotation": {"$type": "6|UnityEngine.Quaternion, UnityEngine.CoreModule",0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": "7|UnityEngine.Matrix4x4, UnityEngine.CoreModule","m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100003,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone3","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100006,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone6","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100009,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone9","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100012,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone12","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100015,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone15","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100018,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone18","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100021,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone21","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100024,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone24","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100027,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone27","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100030,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone30","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100033,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone33","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100036,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone36","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100039,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone39","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100042,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone42","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100045,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone45","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100048,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone48","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100051,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone51","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100054,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone54","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100057,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone57","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100060,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone60","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100063,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone63","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100066,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone66","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100069,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone69","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100072,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone72","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100075,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone75","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100078,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone78","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100081,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone81","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100084,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone84","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100087,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone87","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100090,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone90","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100093,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone93","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100096,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone96","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100099,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone99","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100102,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone102","position": {"$type": 5,0.04,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 35,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0},
+{"$id": 100105,"$type": 4,"name": "SWV59ScreenAChunk12TimelineBone105","position": {"$type": 5,0.0,0.0,0.0},"rotation": {"$type": 6,0.0,0.0,0.0,1.0},"scale": {"$type": 5,1.0,1.0,1.0},"bindPose": {"$type": 7,"m00": 1,"m10": 0,"m20": 0,"m30": 0,"m01": 0,"m11": 1,"m21": 0,"m31": 0,"m02": 0,"m12": 0,"m22": 1,"m32": 0,"m03": 0,"m13": 0,"m23": 0,"m33": 1},"parentId": -1,"m_Type": 0,"m_Speed": 0,"m_Acceleration": 0,"m_ConnectionID": 0,"m_SourceID": 0}
+]},"m_Animations": {"$id": 100108,"$type": "8|Game.Prefabs.ProceduralAnimationProperties+AnimationInfo[], Game","$rlength": 1,"$rcontent": [
+{"$id": 100106,"$type": "9|Game.Prefabs.ProceduralAnimationProperties+AnimationInfo, Game","name": "PT2F5ScreenBChunk45Timeline","animationAsset": $fstrref:"CID:4063ede82b148ed88ff85037c07ae624","layer": 5,"state": 1,"playback": 5,"frameCount": 4626,"frameRate": 5,"acceleration": 0}
+]}},{
+                "$id": 1600231,
+                "$type": "10|Game.Prefabs.EmissiveProperties, Game",
+                "name": "EmissiveProperties",
+                "active": true,
+                "m_SingleLights": {
+                    "$id": 1600232,
+                    "$type": "11|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+SingleLightMapping, Game]], mscorlib",
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "m_MultiLights": {
+                    "$id": 1600233,
+                    "$type": "12|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+MultiLightMapping, Game]], mscorlib",
+                    "$rlength": 3,
+                    "$rcontent": [
+                        {
+                            "$id": 1600234,
+                            "$type": "13|Game.Prefabs.EmissiveProperties+MultiLightMapping, Game",
+                            "previewState": false,
+                            "purpose": 34,
+                            "color": {
+                                "$type": "14|UnityEngine.Color, UnityEngine.CoreModule",
+                                1,
+                                0,
+                                0,
+                                1
+                            },
+                            "colorOff": {
+                                "$type": 14,
+                                0,
+                                0,
+                                0,
+                                1
+                            },
+                            "intensity": 0.016,
+                            "luminance": 0,
+                            "responseTime": 0.2,
+                            "animationIndex": -1,
+                            "layerId": 0
+                        },
+                        {
+                            "$id": 1600235,
+                            "$type": 13,
+                            "previewState": false,
+                            "purpose": 34,
+                            "color": {
+                                "$type": 14,
+                                0,
+                                1,
+                                0,
+                                1
+                            },
+                            "colorOff": {
+                                "$type": 14,
+                                0,
+                                0,
+                                0,
+                                1
+                            },
+                            "intensity": 0.016,
+                            "luminance": 0,
+                            "responseTime": 0.2,
+                            "animationIndex": -1,
+                            "layerId": 1
+                        },
+                        {
+                            "$id": 1600236,
+                            "$type": 13,
+                            "previewState": false,
+                            "purpose": 34,
+                            "color": {
+                                "$type": 14,
+                                0,
+                                0,
+                                1,
+                                1
+                            },
+                            "colorOff": {
+                                "$type": 14,
+                                0,
+                                0,
+                                0,
+                                1
+                            },
+                            "intensity": 0.016,
+                            "luminance": 0,
+                            "responseTime": 0.2,
+                            "animationIndex": -1,
+                            "layerId": 2
+                        }
+                    ]
+                },
+                "m_AnimationCurves": {
+                    "$id": 1600237,
+                    "$type": "15|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+AnimationProperties, Game]], mscorlib",
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                },
+                "m_SignalGroupAnimations": {
+                    "$id": 1600238,
+                    "$type": "16|System.Collections.Generic.List`1[[Game.Prefabs.EmissiveProperties+SignalGroupAnimation, Game]], mscorlib",
+                    "$rlength": 0,
+                    "$rcontent": [
+                    ]
+                }
+            }]},"m_GeometryAsset": $fstrref:"CID:cbdddd3c16982e3df3b244d294229f46","m_SurfaceAssets": {"$id": 900001,"$type": "17|Colossal.IO.AssetDatabase.AssetReference`1[[Colossal.IO.AssetDatabase.SurfaceAsset, Colossal.IO.AssetDatabase, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]][], Colossal.IO.AssetDatabase","$rlength": 1,"$rcontent": [$fstrref:"CID:92a016b3ef5cdad2ba528be384077782"]},"m_Bounds": {"$type": "18|Colossal.Mathematics.Bounds3, Colossal.Mathematics","min": {"$type": "19|Unity.Mathematics.float3, Unity.Mathematics","x": 0.0,"y": 0.0010000000474974513,"z": 0.0010000000474974513},"max": {"$type": 19,"x": 0.3009999990463257,"y": 7.1539998054504395,"z": 8.038999557495117}},"m_SurfaceArea": 1976.389404296875,"m_IndexCount": 216,"m_VertexCount": 144,"m_MeshCount": 1,"m_IsImpostor": false,"m_ManualVTRequired": false}

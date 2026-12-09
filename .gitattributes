@@ -3,3 +3,9 @@
 *.md text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
+
+native-1.420.72/** binary
+companion/Content/** binary
+companion/Dependencies/** binary
+docs/gallery/*.jpg binary
+docs/gallery/*.png binary
