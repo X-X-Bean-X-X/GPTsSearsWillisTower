@@ -1,9 +1,13 @@
-1.420.72 â€” First completed release listing
+1.420.72 - First completed release listing
 
 Combines the tower, furnished podium and observation-level spaces, optional venues and civic upgrades in one building to place. Includes the approved square cover and detailed nighttime Signature Buildings icon.
 
-Promotes the reviewed native 5 fps LCD implementation: all nine videos remain on both screens with the same independent playlist ordering and 925-second cycle. The change reduces each display from 5194 to 1764 animation bones while preserving the existing textures, materials and housing. Separate matched paused/1Ã—/4Ã— close-up median callback intervals improved from 119.10/120.63/120.53ms to 51.40/52.00/52.36ms on the test PC.
+All nine videos remain on both native displays at 5 fps, with independent playlist ordering and a 925-second authored cycle. Each display uses 1764 animation bones instead of 5194. Matched paused/1x/selected-4x close-up median native callback intervals improved from 119.10/120.63/120.53 ms to 51.40/52.00/52.36 ms on the test PC. This is a scoped measurement, not a guaranteed frame rate.
 
-Carries forward the tested garage geometry/marker repairs, fixed owned venue placement, operating hotel/restaurant/shop profiles, civic-service corrections, lighting, artwork and final icon. The required venue companion is 0.4.10.0 with bundled Harmony 2.2.2 and its MIT license.
+Carries forward the tested garage repairs, fixed owned-venue placement, operating hotel/restaurant/shop profiles, civic-service corrections, native lighting, artwork and final icon. The required venue companion is 0.4.10, with bundled Harmony 2.2.2 and its MIT license. Anarchy and owned Park Adventures are required.
 
-Published as a new item at the user's request. The old WIP listing is retained; use one tower package per playset. Public listing, dependency and downloadable-package verification are recorded separately when completed.
+Published through the native CS2 Editor asset-sharing workflow as new Paradox item 171549 under X_Bean_X. The old WIP item 170634 is retained. Enable only one tower package per playset. Public Paradox tower and companion downloads match the tested release bytes. The final dependency binding changes only package.deps; all other 5589 accepted asset members are unchanged.
+
+Paradox hosts ten selected screenshots. The complete 29-photo gallery is included here and on GitHub; its real fire-engine garage photograph is explicitly labeled as earlier native QA.
+
+Reviewed Windows game build: 1.7.0f1 (1452.d68f). Companion Game.dll fingerprint checks remain active. Final QA used Write Everywhere disabled. See docs for exact test scope, the retained passive-playback duration qualification and compatibility limits.

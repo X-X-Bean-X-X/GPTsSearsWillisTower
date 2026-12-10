@@ -2,7 +2,7 @@
 
 Creator: **X_Bean_X**. A combined native Cities: Skylines II building with furnished podium and observation-level spaces, optional operating venues and civic upgrades.
 
-**Publication status:** native Editor upload completed as [the new tower listing 171549](https://mods.paradoxplaza.com/mods/171549/Any), version 1.420.72. Public visibility and the final listing/download checks are in progress. The required [venue companion 171547](https://mods.paradoxplaza.com/mods/171547/Windows), version 0.4.10, is already Public and its anonymous download matches the tested runtime. The legacy WIP listing remains available.
+**Publication status:** [the new tower listing 171549](https://mods.paradoxplaza.com/mods/171549/Any), version 1.420.72, and the required [venue companion 171547](https://mods.paradoxplaza.com/mods/171547/Windows), version 0.4.10, are Public under X_Bean_X. Anonymous downloads match the final native asset and tested companion runtime. GitHub release downloads are being finalized. The legacy WIP listing remains available.
 
 ![Approved promotional cover](docs/Thumbnail.png)
 
@@ -28,7 +28,7 @@ Both native LCD displays retain all nine videos, independent playlist ordering a
 
 ## Validation and limits
 
-The broader G30 campaign covered fresh placement, upgrade/owned-venue setup, access and save/reload. The accepted LCD revision subsequently passed cold native loading and matched paused/normal/maximum-speed close-up measurements. Median native render-callback intervals changed119.10Ã¢â€ â€™51.40ms,120.63Ã¢â€ â€™52.00ms and120.53Ã¢â€ â€™52.36ms on the test PC. These are scoped callback measurements, not guaranteed display FPS or universal compatibility.
+The broader G30 campaign covered fresh placement, upgrade/owned-venue setup, access and save/reload. The accepted LCD revision subsequently passed cold native loading and matched paused/normal/maximum-speed close-up measurements. Median native render-callback intervals changed from 119.10 to 51.40 ms, 120.63 to 52.00 ms and 120.53 to 52.36 ms on the test PC. These are scoped callback measurements, not guaranteed display FPS or universal compatibility.
 
 Passive native playback samples observed all nine clips, all 27 playlist entries and natural wraps on both displays with no phase/structural faults. The original bounded passive report retains its Unverified 925.5-second-duration criterion: polling stopped after 917.56 animation seconds during cleanup. This does not turn that duration into a pass or claim every rendered frame was inspected.
 
