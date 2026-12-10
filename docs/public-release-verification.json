@@ -1,0 +1,81 @@
+{
+  "version": "1.420.72",
+  "creator": "X_Bean_X",
+  "paradox": "https://mods.paradoxplaza.com/mods/171549/Any",
+  "companion": "https://mods.paradoxplaza.com/mods/171547/Windows",
+  "nativePayloadSHA256": "56536e57e03488cc6ec6fec7ced29be455793792ddd02e53b67f385b0a9a7ddb",
+  "nativePayloadCRC": true,
+  "publicDependencies": [
+    {
+      "productType": "DLC",
+      "id": "",
+      "name": "Park Adventures",
+      "version": 1,
+      "dependencyVersion": null,
+      "os": null
+    },
+    {
+      "productType": "MOD",
+      "id": "74604",
+      "name": "Anarchy",
+      "version": 1,
+      "dependencyVersion": null,
+      "os": "Windows"
+    },
+    {
+      "productType": "MOD",
+      "id": "171547",
+      "name": "GPT's Sears | Willis Tower",
+      "version": 1,
+      "dependencyVersion": null,
+      "os": "Windows"
+    }
+  ],
+  "links": [
+    {
+      "url": "https://ko-fi.com/x_bean_x",
+      "type": "kofi",
+      "displayName": null
+    },
+    {
+      "url": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower",
+      "type": "github",
+      "displayName": null
+    }
+  ],
+  "forum": [
+    "https://forum.paradoxplaza.com/forum/threads/gpts-sears-willis-tower.1953167/"
+  ],
+  "paradoxScreenshots": 10,
+  "completeGalleryImages": 29,
+  "githubRelease": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72",
+  "tag": "v1.420.72",
+  "taggedSourceCommit": "1231dd1e470c832957664a81f31bc3f9e54c6068",
+  "assets": [
+    {
+      "name": "GPTsSearsWillisTower-1.420.72.zip",
+      "url": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/download/v1.420.72/GPTsSearsWillisTower-1.420.72.zip",
+      "bytes": 206173796,
+      "sha256": "9e910d4e4b9ad480934e1d90f93e3925e37b532d1503ba4ed10262ce95213d3a",
+      "anonymousDownloadVerified": true,
+      "zipCRC": true
+    },
+    {
+      "name": "GPTsSearsWillisTower-VenueFixedPlacement-0.4.10.zip",
+      "url": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/download/v1.420.72/GPTsSearsWillisTower-VenueFixedPlacement-0.4.10.zip",
+      "bytes": 384309,
+      "sha256": "35432177747f4741a64b99c49424e0e02cd73f3cae44f4b7256f3a38a251d4b5",
+      "anonymousDownloadVerified": true,
+      "zipCRC": true
+    },
+    {
+      "name": "GPTsSearsWillisTower-1.420.72-Gallery.zip",
+      "url": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/download/v1.420.72/GPTsSearsWillisTower-1.420.72-Gallery.zip",
+      "bytes": 11063145,
+      "sha256": "e8f5f963eafb9c6bb65f7c28ec25a8d1217ed5b86a51ce04574826f3a789af71",
+      "anonymousDownloadVerified": true,
+      "zipCRC": true
+    }
+  ],
+  "validationScope": "Reviewed Windows 1.7.0f1; final matched QA with Write Everywhere disabled. See README for test limits."
+}
