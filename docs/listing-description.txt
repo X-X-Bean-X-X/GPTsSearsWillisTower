@@ -1,16 +1,16 @@
 GPT's Sears | Willis Tower
-by X_Bean_X · Version 1.420.72
+by X_Bean_X Â· Version 1.420.72
 
 A Chicago landmark, from the bundled-tube skyline to the furnished podium and observation level. Place one tower, then choose its optional destinations and services through the building's upgrade panel.
 
 EXPLORE THE COMPLEX
-• Glass Jackson Boulevard atrium, public lobby, modern artwork and landscaped roof terraces.
-• Skyline Galleria with eleven operating shops, Grand Utopia Hotel and Morton's Steakhouse.
-• Franklin Food Court, Skydeck, The Ledge & Photos, and observation-level dining.
-• Underground parking with an authored private driveway and ramp.
-• Optional civic/service upgrades and a firefighting helipad.
-• Three native nighttime window-light patterns and detailed architectural lighting.
-• Both Jackson displays retain all nine videos, using optimized native 5 fps playback. No separate video or lighting mod is required.
+â€¢ Glass Jackson Boulevard atrium, public lobby, modern artwork and landscaped roof terraces.
+â€¢ Skyline Galleria with eleven operating shops, Grand Utopia Hotel and Morton's Steakhouse.
+â€¢ Franklin Food Court, Skydeck, The Ledge & Photos, and observation-level dining.
+â€¢ Underground parking with an authored private driveway and ramp.
+â€¢ Optional civic/service upgrades and a firefighting helipad.
+â€¢ Three native nighttime window-light patterns and detailed architectural lighting.
+â€¢ Both Jackson displays retain all nine videos, using optimized native 5 fps playback. No separate video or lighting mod is required.
 
 REQUIREMENTS AND PLACEMENT
 Anarchy and GPT's Sears | Willis Tower - Venue Fixed Placement 0.4.10 are required for the supported workflow. Keep the companion enabled when placing and loading the tower. The listing's dependencies should install them with the asset.
@@ -32,3 +32,6 @@ GitHub: https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower
 Discussion: https://forum.paradoxplaza.com/forum/threads/gpts-sears-willis-tower.1953167/
 
 AI-assisted development, custom artwork and promotional cover composition. Gallery photographs are actual in-game captures. No endorsement by the depicted building, businesses, Colossal Order or Paradox Interactive is implied.
+
+
+Required subscriptions: Anarchy (74604) and GPT's Sears | Willis Tower - Venue Fixed Placement (171547). Required owned game content: Park Adventures. Enable only one of the completed and legacy WIP tower packages per playset.

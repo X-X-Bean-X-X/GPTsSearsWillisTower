@@ -1,10 +1,10 @@
 {
   "package": "GPTs Sears - Willis Tower 1.420.72.cok",
-  "sha256": "cac111f02559df63239f3a9b4bf26e7cdd096c3a454313674e4e613efe0ee08f",
+  "sha256": "56536e57e03488cc6ec6fec7ced29be455793792ddd02e53b67f385b0a9a7ddb",
   "cid": "f6f454c986f749349dfe3c3cc778a2df",
   "source_directory": "native-1.420.72",
   "version": "1.420.72",
-  "publicationStatus": "Awaiting correct Paradox publisher sign-in and final companion dependency binding",
+  "publicationStatus": "Final dependency metadata bound; native sharing pending",
   "comment": "",
   "members": [
     {
@@ -1074,7 +1074,7 @@
         0,
         0
       ],
-      "sha256": "221dc45c911465f41723cfcf51f66fd00431c6a53da6e4c071349fa6267817b6",
+      "sha256": "3e2bf1a7116874b9a8249b880ef1cae85c2432c6a3740a4434cdc981830f59b6",
       "comment": "",
       "extra": ""
     },

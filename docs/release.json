@@ -2,14 +2,23 @@
   "name": "GPT's Sears | Willis Tower",
   "creator": "X_Bean_X",
   "version": "1.420.72",
-  "status": "Awaiting Paradox publisher sign-in",
-  "payloadSHA256": "cac111f02559df63239f3a9b4bf26e7cdd096c3a454313674e4e613efe0ee08f",
+  "status": "Companion public and download-verified; final new tower publication in progress",
+  "payloadSHA256": "56536e57e03488cc6ec6fec7ced29be455793792ddd02e53b67f385b0a9a7ddb",
   "runtimeCompanion": "0.4.10.0",
-  "publicCompanionId": null,
+  "publicCompanionId": "171547",
   "publicTowerId": null,
   "legacyTowerId": "170634",
   "galleryImages": 29,
   "github": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower",
   "forum": "https://forum.paradoxplaza.com/forum/threads/gpts-sears-willis-tower.1953167/",
-  "kofi": "https://ko-fi.com/x_bean_x"
+  "kofi": "https://ko-fi.com/x_bean_x",
+  "acceptedPayloadSHA256": "cac111f02559df63239f3a9b4bf26e7cdd096c3a454313674e4e613efe0ee08f",
+  "requiredMods": [
+    "74604",
+    "171547"
+  ],
+  "requiredDLCs": [
+    "ParkAdventures"
+  ],
+  "dependencyOnlyFinalization": true
 }

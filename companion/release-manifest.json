@@ -10,6 +10,9 @@
   "archive": "GPTsSearsWillisTower-VenueFixedPlacement-0.4.10.zip",
   "archiveSHA256": "35432177747f4741a64b99c49424e0e02cd73f3cae44f4b7256f3a38a251d4b5",
   "matchesTestedRuntime": true,
-  "publication": false,
-  "publicListingId": null
+  "publication": true,
+  "publicListingId": "171547",
+  "publicDownloadVerified": true,
+  "publicAuthor": "X_Bean_X",
+  "publicAcl": "public"
 }

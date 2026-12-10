@@ -2,15 +2,17 @@
 
 Creator: **X_Bean_X**. A combined native Cities: Skylines II building with furnished podium and observation-level spaces, optional operating venues and civic upgrades.
 
-**Publication status:** accepted release payload and source are ready; the new Paradox listing and companion ID are awaiting the correct publisher sign-in. The older WIP remains available through its original listing and Git tag. The final release links and package dependency metadata will be recorded after publication.
+**Publication status:** the required venue companion is published as [171547](https://mods.paradoxplaza.com/mods/171547/Windows), version 0.4.10. Its anonymous public download matches the tested runtime. The final tower package is ready for a new native Editor listing, version 1.420.72; publication verification is in progress. The legacy WIP listing and Git tag remain available.
 
 ![Approved promotional cover](docs/Thumbnail.png)
 
 ## Place one tower
 
-Enable **Anarchy** and **GPT's Sears | Willis Tower - Venue Fixed Placement 0.4.10**. The final Paradox dependency links are the supported subscriber workflow. The COK alone does not contain the venue companion code. Use one tower package per playset; disable the old WIP package when using the completed listing, since their stable building identities overlap.
+Own **Park Adventures** and enable [Anarchy (74604)](https://mods.paradoxplaza.com/mods/74604/Windows) and [GPT's Sears | Willis Tower - Venue Fixed Placement 0.4.10 (171547)](https://mods.paradoxplaza.com/mods/171547/Windows). The final Paradox dependency links are the supported subscriber workflow. The COK alone does not contain the venue companion code. Use one tower package per playset; disable the old WIP package when using the completed listing, since their stable building identities overlap.
 
 Place the Signature Building, position it, provide suitable roads/pedestrian access and utilities, then purchase optional upgrades. Hotel, restaurant and retail activity still requires normal native workers, goods and customers. The Jackson roadside shelter needs an ordinary city bus route and depot. There is no tower-owned shuttle depot.
+
+[Subscriber setup and dependency instructions](docs/dependencies.md).
 
 ## Included spaces
 
@@ -26,7 +28,7 @@ Both native LCD displays retain all nine videos, independent playlist ordering a
 
 ## Validation and limits
 
-The broader G30 campaign covered fresh placement, upgrade/owned-venue setup, access and save/reload. The accepted LCD revision subsequently passed cold native loading and matched paused/normal/maximum-speed close-up measurements. Median native render-callback intervals changed119.10→51.40ms,120.63→52.00ms and120.53→52.36ms on the test PC. These are scoped callback measurements, not guaranteed display FPS or universal compatibility.
+The broader G30 campaign covered fresh placement, upgrade/owned-venue setup, access and save/reload. The accepted LCD revision subsequently passed cold native loading and matched paused/normal/maximum-speed close-up measurements. Median native render-callback intervals changed119.10â†’51.40ms,120.63â†’52.00ms and120.53â†’52.36ms on the test PC. These are scoped callback measurements, not guaranteed display FPS or universal compatibility.
 
 Passive native playback samples observed all nine clips, all 27 playlist entries and natural wraps on both displays with no phase/structural faults. The original bounded passive report retains its Unverified 925.5-second-duration criterion: polling stopped after 917.56 animation seconds during cleanup. This does not turn that duration into a pass or claim every rendered frame was inspected.
 
