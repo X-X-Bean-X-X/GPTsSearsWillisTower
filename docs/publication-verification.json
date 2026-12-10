@@ -5,7 +5,7 @@
   "author": "X_Bean_X",
   "version": "1.420.72",
   "state": "published",
-  "visibility": "unlisted",
+  "visibility": "public",
   "anonymousDownload": "https://modscontent.paradox-interactive.com/cities_skylines_2/9d30c987-7277-47a8-ad8b-ddf2c97c3695/content/sources/9d30c987-7277-47a8-ad8b-ddf2c97c3695_1.zip",
   "outerZipSHA256": "1a8463f97f38cf38d06ba723ae900279d3a7c2467322edf3002c220c81804e31",
   "payloadSHA256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03",
@@ -31,5 +31,11 @@
   "testedPayloadByteIdentical": true,
   "githubRelease": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72-all-in-one",
   "taggedSourceCommit": "3b3b43f04113b65a15e61a16fb6df7728cbca36a",
-  "githubDownloadsVerified": true
+  "githubDownloadsVerified": true,
+  "initialPublicationVisibility": "unlisted",
+  "visibilityLastObservedUTC": "2026-12-10T16:54:36.054415+00:00",
+  "retiredItems": {
+    "171547": "removedByUser",
+    "171549": "removedByUser"
+  }
 }

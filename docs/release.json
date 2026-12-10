@@ -4,7 +4,7 @@
   "creator": "X_Bean_X",
   "version": "1.420.72",
   "newListing": true,
-  "visibility": "Unlisted",
+  "visibility": "Public",
   "finalPayloadSHA256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03",
   "outerPackageCID": "34a080100ed542b6a64954cbbfd69e71",
   "nativePackageName": "GPTs Sears - Willis Tower 1.420.72 All In One",
@@ -34,7 +34,7 @@
   "kofi": "https://ko-fi.com/x_bean_x",
   "publishedId": "171574",
   "packageFile": "GPTs Sears - Willis Tower 1.420.72 All In One.cok",
-  "publicationStatus": "published-unlisted-downloads-verified",
+  "publicationStatus": "published-public-downloads-verified-cleanup-complete",
   "validationReport": "validation-all-in-one.json",
   "paradox": "https://mods.paradoxplaza.com/mods/171574/Any",
   "publicDownloadsVerified": true,
@@ -42,5 +42,12 @@
   "taggedSourceCommit": "3b3b43f04113b65a15e61a16fb6df7728cbca36a",
   "runtimeSourceAndPackageCorrespondenceVerified": true,
   "externalLinksVerified": true,
-  "paradoxDownloadPayloadSHA256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03"
+  "paradoxDownloadPayloadSHA256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03",
+  "initialPublicationVisibility": "Unlisted",
+  "retiredParadoxIds": [
+    "171547",
+    "171549"
+  ],
+  "retirementBy": "user",
+  "retirementVerifiedUTC": "2026-12-10T16:54:36.054415+00:00"
 }

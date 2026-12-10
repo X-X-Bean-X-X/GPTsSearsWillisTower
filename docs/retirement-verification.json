@@ -1,0 +1,44 @@
+{
+  "utc": "2026-12-10T16:54:36.054415+00:00",
+  "userReportedDeletion": true,
+  "deletedBy": "user",
+  "checks": [
+    {
+      "id": "171547",
+      "httpStatus": 200,
+      "result": "OK",
+      "displayName": "GPT's Sears | Willis Tower",
+      "author": "X_Bean_X",
+      "state": "removedByUser",
+      "acl": "unlisted",
+      "userModVersion": "0.4.10",
+      "updating": false
+    },
+    {
+      "id": "171549",
+      "httpStatus": 200,
+      "result": "OK",
+      "displayName": "GPT's Sears | Willis Tower",
+      "author": "X_Bean_X",
+      "state": "removedByUser",
+      "acl": "unlisted",
+      "userModVersion": "1.420.72",
+      "updating": false
+    },
+    {
+      "id": "171574",
+      "httpStatus": 200,
+      "result": "OK",
+      "displayName": "GPT's Sears | Willis Tower",
+      "author": "X_Bean_X",
+      "state": "published",
+      "acl": "public",
+      "userModVersion": "1.420.72",
+      "updating": false
+    }
+  ],
+  "status": "passed",
+  "newListingStillPublished": true,
+  "currentVisibility": "Public",
+  "gameCalls": 0
+}

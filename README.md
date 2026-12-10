@@ -2,7 +2,9 @@
 
 Creator: **X_Bean_X**. One subscription contains the tower, its optional upgrades and its operating-venue runtime.
 
-**Published:** [new all-in-one Paradox item 171574](https://mods.paradoxplaza.com/mods/171574/Any), version **1.420.72**, **Unlisted at the creator's request**. Anyone with the link can view and subscribe; it is excluded from search/browsing. The anonymous Paradox download matches all 5,595 tested package members. [GitHub release downloads](https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72-all-in-one) are verified separately. See [publication verification](docs/publication-verification.json).
+**Published:** [new all-in-one Paradox item 171574](https://mods.paradoxplaza.com/mods/171574/Any), version **1.420.72**, **Public**. The anonymous Paradox download matches all 5,595 tested package members. [GitHub release downloads](https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72-all-in-one) are verified separately. See [publication verification](docs/publication-verification.json).
+
+The previous split listings **171547** and **171549** were removed by the creator after the replacement download was verified.
 
 ![Approved promotional cover](docs/Thumbnail.png)
 
