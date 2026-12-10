@@ -1,0 +1,35 @@
+{
+  "utc": "2026-12-10T11:07:17.692672+00:00",
+  "modId": "171574",
+  "url": "https://mods.paradoxplaza.com/mods/171574/Any",
+  "author": "X_Bean_X",
+  "version": "1.420.72",
+  "state": "published",
+  "visibility": "unlisted",
+  "anonymousDownload": "https://modscontent.paradox-interactive.com/cities_skylines_2/9d30c987-7277-47a8-ad8b-ddf2c97c3695/content/sources/9d30c987-7277-47a8-ad8b-ddf2c97c3695_1.zip",
+  "outerZipSHA256": "1a8463f97f38cf38d06ba723ae900279d3a7c2467322edf3002c220c81804e31",
+  "payloadSHA256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03",
+  "all5595MembersMatch": true,
+  "allMembersStored": true,
+  "nativeFullCRC": true,
+  "runtimeFiles": {
+    "GPTSearsDiningFixedPlacement.dll": "2893c58a333c2185274943ce7b80f19ba78b4096480ccc73196f45e3c9cb7bdc",
+    "0Harmony.dll": "0de0118c8f1d4408de389ca33b46d2ff7778f3a8541b430cae729ec913d899c7",
+    "0Harmony-LICENSE.txt": "407ddd98200c9f17f49942b5a7791e288a2bd553b59bf2f462db87dbb21c50bc"
+  },
+  "modDependencies": [
+    "74604"
+  ],
+  "ownedDLC": "ParkAdventures",
+  "separateSearsCompanionRequired": false,
+  "externalLinks": {
+    "kofi": "https://ko-fi.com/x_bean_x",
+    "github": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower"
+  },
+  "forum": "https://forum.paradoxplaza.com/forum/threads/gpts-sears-willis-tower.1953167/",
+  "listingScreenshots": 10,
+  "testedPayloadByteIdentical": true,
+  "githubRelease": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72-all-in-one",
+  "taggedSourceCommit": "3b3b43f04113b65a15e61a16fb6df7728cbca36a",
+  "githubDownloadsVerified": true
+}

@@ -32,8 +32,15 @@
   "githubReleaseTag": "v1.420.72-all-in-one",
   "forum": "https://forum.paradoxplaza.com/forum/threads/gpts-sears-willis-tower.1953167/",
   "kofi": "https://ko-fi.com/x_bean_x",
-  "publishedId": null,
+  "publishedId": "171574",
   "packageFile": "GPTs Sears - Willis Tower 1.420.72 All In One.cok",
-  "publicationStatus": "native-upload-pending",
-  "validationReport": "validation-all-in-one.json"
+  "publicationStatus": "published-unlisted-downloads-verified",
+  "validationReport": "validation-all-in-one.json",
+  "paradox": "https://mods.paradoxplaza.com/mods/171574/Any",
+  "publicDownloadsVerified": true,
+  "githubRelease": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72-all-in-one",
+  "taggedSourceCommit": "3b3b43f04113b65a15e61a16fb6df7728cbca36a",
+  "runtimeSourceAndPackageCorrespondenceVerified": true,
+  "externalLinksVerified": true,
+  "paradoxDownloadPayloadSHA256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03"
 }
