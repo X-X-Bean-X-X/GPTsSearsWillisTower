@@ -2,7 +2,7 @@
   "name": "GPT's Sears | Willis Tower",
   "creator": "X_Bean_X",
   "version": "1.420.72",
-  "status": "Published; public Paradox and GitHub downloads verified",
+  "status": "Published Unlisted at user request; anonymous Paradox and public GitHub downloads verified",
   "payloadSHA256": "56536e57e03488cc6ec6fec7ced29be455793792ddd02e53b67f385b0a9a7ddb",
   "runtimeCompanion": "0.4.10.0",
   "publicCompanionId": "171547",
@@ -29,5 +29,6 @@
   "githubRelease": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72",
   "githubReleaseTag": "v1.420.72",
   "taggedSourceCommit": "1231dd1e470c832957664a81f31bc3f9e54c6068",
-  "publicDownloadsVerified": true
+  "publicDownloadsVerified": true,
+  "paradoxVisibility": "unlisted"
 }

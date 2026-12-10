@@ -2,6 +2,8 @@
   "version": "1.420.72",
   "creator": "X_Bean_X",
   "paradox": "https://mods.paradoxplaza.com/mods/171549/Any",
+  "paradoxVisibility": "unlisted",
+  "userRequestedVisibility": true,
   "companion": "https://mods.paradoxplaza.com/mods/171547/Windows",
   "nativePayloadSHA256": "56536e57e03488cc6ec6fec7ced29be455793792ddd02e53b67f385b0a9a7ddb",
   "nativePayloadCRC": true,

@@ -2,7 +2,7 @@
 
 Creator: **X_Bean_X**. A combined native Cities: Skylines II building with furnished podium and observation-level spaces, optional operating venues and civic upgrades.
 
-**Publication status:** [the new tower listing 171549](https://mods.paradoxplaza.com/mods/171549/Any), version 1.420.72, and the required [venue companion 171547](https://mods.paradoxplaza.com/mods/171547/Windows), version 0.4.10, are Public under X_Bean_X. Anonymous downloads match the final native asset and tested companion runtime. [The GitHub release downloads](https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72) are public and their downloaded checksums are verified. The legacy WIP package was not modified by this release; the current Paradox API reports its listing as removed and unlisted.
+**Publication status:** [the new tower listing 171549](https://mods.paradoxplaza.com/mods/171549/Any), version 1.420.72, is **Unlisted at the user's request**: its share link works, while it is excluded from search/browsing. The required [venue companion 171547](https://mods.paradoxplaza.com/mods/171547/Windows), version 0.4.10, is Public. Both anonymous downloads match the release bytes. [GitHub release downloads](https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72) are public and their downloaded checksums are verified. The current API reports the separate old WIP listing 170634 as removed and unlisted; this release did not delete or edit it.
 
 ![Approved promotional cover](docs/Thumbnail.png)
 
