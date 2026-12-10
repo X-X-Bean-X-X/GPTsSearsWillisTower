@@ -1,16 +1,16 @@
 GPT's Sears | Willis Tower
-by X_Bean_X Â· Version 1.420.72
+by X_Bean_X Ãƒâ€šÃ‚Â· Version 1.420.72
 
 A Chicago landmark, from the bundled-tube skyline to the furnished podium and observation level. Place one tower, then choose its optional destinations and services through the building's upgrade panel.
 
 EXPLORE THE COMPLEX
-â€¢ Glass Jackson Boulevard atrium, public lobby, modern artwork and landscaped roof terraces.
-â€¢ Skyline Galleria with eleven operating shops, Grand Utopia Hotel and Morton's Steakhouse.
-â€¢ Franklin Food Court, Skydeck, The Ledge & Photos, and observation-level dining.
-â€¢ Underground parking with an authored private driveway and ramp.
-â€¢ Optional civic/service upgrades and a firefighting helipad.
-â€¢ Three native nighttime window-light patterns and detailed architectural lighting.
-â€¢ Both Jackson displays retain all nine videos, using optimized native 5 fps playback. No separate video or lighting mod is required.
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Glass Jackson Boulevard atrium, public lobby, modern artwork and landscaped roof terraces.
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Skyline Galleria with eleven operating shops, Grand Utopia Hotel and Morton's Steakhouse.
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Franklin Food Court, Skydeck, The Ledge & Photos, and observation-level dining.
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Underground parking with an authored private driveway and ramp.
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Optional civic/service upgrades and a firefighting helipad.
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Three native nighttime window-light patterns and detailed architectural lighting.
+ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Both Jackson displays retain all nine videos, using optimized native 5 fps playback. No separate video or lighting mod is required.
 
 REQUIREMENTS AND PLACEMENT
 Anarchy and GPT's Sears | Willis Tower - Venue Fixed Placement 0.4.10 are required for the supported workflow. Keep the companion enabled when placing and loading the tower. The listing's dependencies should install them with the asset.
@@ -24,7 +24,7 @@ This is a NEW listing. The older WIP remains available. Enable only one Sears | 
 PERFORMANCE AND COMPATIBILITY
 The nine-video 5 fps version reduced median native render-callback intervals by about 57% in matched paused/normal/maximum-speed Jackson close-ups on the test PC. Results depend on view, hardware, graphics settings, city and other mods; this is not a guaranteed frame rate. Video playback rate is separate from game FPS.
 
-Reviewed on Windows, Cities: Skylines II1.7.0f1 (1452.d68f). The companion verifies the reviewed game assembly and declines to activate after an unreviewed game update. Final QA used Write Everywhere disabled; compatibility with Write Everywhere is not certified. Source, build instructions, validation scope and limitations are on GitHub.
+Reviewed on Windows, Cities: Skylines II 1.7.0f1 (1452.d68f). The companion verifies the reviewed game assembly and declines to activate after an unreviewed game update. Final QA used Write Everywhere disabled; compatibility with Write Everywhere is not certified. Source, build instructions, validation scope and limitations are on GitHub.
 
 SUPPORT AND PROJECT
 Ko-fi: https://ko-fi.com/x_bean_x
@@ -35,3 +35,8 @@ AI-assisted development, custom artwork and promotional cover composition. Galle
 
 
 Required subscriptions: Anarchy (74604) and GPT's Sears | Willis Tower - Venue Fixed Placement (171547). Required owned game content: Park Adventures. Enable only one of the completed and legacy WIP tower packages per playset.
+
+The complete linked gallery contains 28 photographs of the accepted 5 fps build and one earlier native garage QA photograph of a real returning fire engine. No synthetic vehicle was inserted.
+
+FULL 29-PHOTO GALLERY
+Paradox permits ten listing screenshots. Explore every day/night, close/far and interior view in the complete gallery: https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/blob/main/docs/gallery/README.md
