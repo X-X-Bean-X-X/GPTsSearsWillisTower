@@ -2,11 +2,11 @@
   "name": "GPT's Sears | Willis Tower",
   "creator": "X_Bean_X",
   "version": "1.420.72",
-  "status": "Companion public and download-verified; final new tower publication in progress",
+  "status": "Native Editor upload complete; public visibility/download closeout in progress",
   "payloadSHA256": "56536e57e03488cc6ec6fec7ced29be455793792ddd02e53b67f385b0a9a7ddb",
   "runtimeCompanion": "0.4.10.0",
   "publicCompanionId": "171547",
-  "publicTowerId": null,
+  "publicTowerId": "171549",
   "legacyTowerId": "170634",
   "galleryImages": 29,
   "github": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower",
@@ -20,5 +20,10 @@
   "requiredDLCs": [
     "ParkAdventures"
   ],
-  "dependencyOnlyFinalization": true
+  "dependencyOnlyFinalization": true,
+  "paradox": "https://mods.paradoxplaza.com/mods/171549/Any",
+  "companion": "https://mods.paradoxplaza.com/mods/171547/Windows",
+  "paradoxGalleryImages": 10,
+  "fullGalleryImages": 29,
+  "fullGallery": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/blob/main/docs/gallery/README.md"
 }

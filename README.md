@@ -2,7 +2,7 @@
 
 Creator: **X_Bean_X**. A combined native Cities: Skylines II building with furnished podium and observation-level spaces, optional operating venues and civic upgrades.
 
-**Publication status:** the required venue companion is published as [171547](https://mods.paradoxplaza.com/mods/171547/Windows), version 0.4.10. Its anonymous public download matches the tested runtime. The final tower package is ready for a new native Editor listing, version 1.420.72; publication verification is in progress. The legacy WIP listing and Git tag remain available.
+**Publication status:** native Editor upload completed as [the new tower listing 171549](https://mods.paradoxplaza.com/mods/171549/Any), version 1.420.72. Public visibility and the final listing/download checks are in progress. The required [venue companion 171547](https://mods.paradoxplaza.com/mods/171547/Windows), version 0.4.10, is already Public and its anonymous download matches the tested runtime. The legacy WIP listing remains available.
 
 ![Approved promotional cover](docs/Thumbnail.png)
 
@@ -28,7 +28,7 @@ Both native LCD displays retain all nine videos, independent playlist ordering a
 
 ## Validation and limits
 
-The broader G30 campaign covered fresh placement, upgrade/owned-venue setup, access and save/reload. The accepted LCD revision subsequently passed cold native loading and matched paused/normal/maximum-speed close-up measurements. Median native render-callback intervals changed119.10â†’51.40ms,120.63â†’52.00ms and120.53â†’52.36ms on the test PC. These are scoped callback measurements, not guaranteed display FPS or universal compatibility.
+The broader G30 campaign covered fresh placement, upgrade/owned-venue setup, access and save/reload. The accepted LCD revision subsequently passed cold native loading and matched paused/normal/maximum-speed close-up measurements. Median native render-callback intervals changed119.10Ã¢â€ â€™51.40ms,120.63Ã¢â€ â€™52.00ms and120.53Ã¢â€ â€™52.36ms on the test PC. These are scoped callback measurements, not guaranteed display FPS or universal compatibility.
 
 Passive native playback samples observed all nine clips, all 27 playlist entries and natural wraps on both displays with no phase/structural faults. The original bounded passive report retains its Unverified 925.5-second-duration criterion: polling stopped after 917.56 animation seconds during cleanup. This does not turn that duration into a pass or claim every rendered frame was inspected.
 
@@ -36,7 +36,7 @@ Reviewed Windows game: **1.7.0f1 (1452.d68f)**. The helper checks the reviewed G
 
 ## Gallery and links
 
-[View the 29-image gallery](docs/gallery/index.html). The PNG/JPEG files are actual game captures. One explicitly labeled fire-engine image comes from earlier native garage QA; the other 28 are from the accepted5fps build. The promotional cover and icon use AI-assisted artwork.
+[View the complete 29-photo gallery](docs/gallery/README.md). The PNG/JPEG files are actual game captures. One explicitly labeled fire-engine image comes from earlier native garage QA; the other 28 are from the accepted5fps build. The promotional cover and icon use AI-assisted artwork.
 
 - [Support on Ko-fi](https://ko-fi.com/x_bean_x)
 - [GitHub project](https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower)
