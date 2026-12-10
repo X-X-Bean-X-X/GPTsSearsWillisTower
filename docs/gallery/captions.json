@@ -121,15 +121,15 @@
     "nativeFrame": 4975165
   },
   {
-    "file": "12-hotel-reception-r2.jpg",
-    "caption": "Grand Utopia Hotel reception and lounge, an optional upgrade.",
-    "sourceLabel": "12-hotel-reception-r2",
-    "sourceSHA256": "e3c2a67a0d2e41a2e9c93e130212007fbfc3833070444acbb866c53608aad03a",
-    "sha256": "7e5ef99e043e0ff76e96d19bdc80cca3cf60220c252e7b70fd7b12367d6a615c",
+    "file": "12-lobby-seating-current.jpg",
+    "caption": "The approved ground-level lobby seating beside the stairs: updated furniture, aligned end couch and matching gaps.",
+    "sourceLabel": "r7-lobby-aligned-seating",
+    "sourceSHA256": "a6d9e51757bb8b37e318936833d9d096a726bc0ad9cd0918bfb4a0758f511b04",
+    "sha256": "7c7b327bbaf3a270b5e0e7f06b30d6d0e547217bda660379d15d34030a10d8f0",
     "width": 1920,
     "height": 1080,
-    "provenance": "Current accepted5fps tower, native Photo Mode and clean still capture",
-    "nativeFrame": 4975264
+    "provenance": "Current approved Furniture R7 all-in-one package; actual native clean still capture",
+    "nativeFrame": 5110234
   },
   {
     "file": "13-hotel-entrance.jpg",

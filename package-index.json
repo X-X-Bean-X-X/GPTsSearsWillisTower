@@ -1,11 +1,10 @@
 {
-  "package": "GPTs Sears - Willis Tower 1.420.72.cok",
-  "sha256": "56536e57e03488cc6ec6fec7ced29be455793792ddd02e53b67f385b0a9a7ddb",
-  "cid": "f6f454c986f749349dfe3c3cc778a2df",
+  "package": "GPTs Sears - Willis Tower 1.420.72 All In One.cok",
+  "sha256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03",
+  "cid": "34a080100ed542b6a64954cbbfd69e71",
   "source_directory": "native-1.420.72",
   "version": "1.420.72",
-  "publicationStatus": "Final dependency metadata bound; native sharing pending",
-  "comment": "",
+  "publicationStatus": "All-in-one technical checks passed; new Paradox upload/download pending",
   "members": [
     {
       "compress_type": 0,
@@ -1074,7 +1073,7 @@
         0,
         0
       ],
-      "sha256": "3e2bf1a7116874b9a8249b880ef1cae85c2432c6a3740a4434cdc981830f59b6",
+      "sha256": "348390861117f845297a8b952aa47bcf79d23a493428f00028451d16e7939b65",
       "comment": "",
       "extra": ""
     },
@@ -101370,7 +101369,7 @@
         48,
         4
       ],
-      "sha256": "97017f20909d0277fc07ff22465fbe5ca53c57ab6851f278e61a5c5ba6f35a1a",
+      "sha256": "0949181ed722c4be0a7cfa5ee3e476570877bd92e228ad14cda61e9b746bb6ec",
       "comment": "",
       "extra": ""
     },
@@ -101412,7 +101411,7 @@
         48,
         4
       ],
-      "sha256": "d74280c80b53cfa03aa8bef9a356cb6279836bc450bd91dfd9c26e9697e45ad1",
+      "sha256": "10614cde37728d3ddddbfc1819fd88765f0675004d7c33e50799f4972501db41",
       "comment": "",
       "extra": ""
     },
@@ -104730,7 +104729,7 @@
         51,
         0
       ],
-      "sha256": "9c70f32456cdcd4a10906e53b112a399ee212e7f6ea26af89b2c4cfa7526381a",
+      "sha256": "b6d5badf74e552d1db06184c483bd7120aca1063ebaaf8061020e4ee6c31335f",
       "comment": "",
       "extra": ""
     },
@@ -104772,7 +104771,7 @@
         51,
         0
       ],
-      "sha256": "377c4959bb2e8d97b0165394f39e1260c92dfa1876e2aac60234d12939f92d26",
+      "sha256": "11367e1e2b46e14c4b6749036a0835aa207c40b2ba51cc2a0f4577e559d51c45",
       "comment": "",
       "extra": ""
     },
@@ -106326,7 +106325,7 @@
         3,
         54
       ],
-      "sha256": "87549c8447fda9d2c85847fcac8d6f047b1877cc64c1fbd6148ccbb3ba1e9865",
+      "sha256": "43b61f34eeb6eadb6111e32397e6bc465aa9ae818492fad816e21f770cfbbd5f",
       "comment": "",
       "extra": ""
     },
@@ -106368,7 +106367,7 @@
         3,
         54
       ],
-      "sha256": "760f8e6cab65aa2d0e49e0c4ea202b40deede3a887b5bda3ec02e8f98afe4708",
+      "sha256": "e384e43ceefb72b98a06bb6a66eb6d59d124dc6a5a4c41682a002a4418635f3b",
       "comment": "",
       "extra": ""
     },
@@ -117396,6 +117395,112 @@
       "sha256": "a36f35fe2ebb0a6451d475efcf6e643fd864198d38759738682414c9f11bd787",
       "comment": "",
       "extra": ""
+    },
+    {
+      "compress_type": 0,
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "name": "GPTSearsDiningFixedPlacement.dll",
+      "date_time": [
+        2026,
+        12,
+        10,
+        0,
+        22,
+        12
+      ],
+      "sha256": "2893c58a333c2185274943ce7b80f19ba78b4096480ccc73196f45e3c9cb7bdc",
+      "comment": "",
+      "extra": ""
+    },
+    {
+      "compress_type": 0,
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "name": "GPTSearsDiningFixedPlacement.dll.cid",
+      "date_time": [
+        2026,
+        12,
+        10,
+        0,
+        22,
+        12
+      ],
+      "sha256": "6279ffbb002347b2b21e233ac6593a3282a8cac990016cef9017a349329e2936",
+      "comment": "",
+      "extra": ""
+    },
+    {
+      "compress_type": 0,
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "name": "0Harmony.dll",
+      "date_time": [
+        2026,
+        12,
+        10,
+        0,
+        22,
+        12
+      ],
+      "sha256": "0de0118c8f1d4408de389ca33b46d2ff7778f3a8541b430cae729ec913d899c7",
+      "comment": "",
+      "extra": ""
+    },
+    {
+      "compress_type": 0,
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "name": "0Harmony.dll.cid",
+      "date_time": [
+        2026,
+        12,
+        10,
+        0,
+        22,
+        12
+      ],
+      "sha256": "a345af4683e5631dd52637d5328ca008b314ca820badf46df80df585abbab9b3",
+      "comment": "",
+      "extra": ""
+    },
+    {
+      "compress_type": 0,
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "name": "0Harmony-LICENSE.txt",
+      "date_time": [
+        2026,
+        12,
+        10,
+        0,
+        22,
+        12
+      ],
+      "sha256": "407ddd98200c9f17f49942b5a7791e288a2bd553b59bf2f462db87dbb21c50bc",
+      "comment": "",
+      "extra": ""
     }
-  ]
+  ],
+  "comment": ""
 }

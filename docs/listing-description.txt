@@ -16,19 +16,19 @@ A Chicago landmark, from the bundled-tube skyline to the furnished podium and ob
 
 ## Requirements and placement
 
-Required subscriptions: **Anarchy (74604)** and **GPT's Sears | Willis Tower - Venue Fixed Placement 0.4.10 (171547)**. Required owned game content: **Park Adventures**. Keep the companion enabled when placing and loading the tower. The listing declares both mod dependencies.
+Required subscription: **Anarchy (74604)**. Required owned game content: **Park Adventures**. The tower and its venue-operation runtime are included together in this single item. **No separate Sears venue-companion subscription is required.**
 
 Use the Signature Buildings entry. Position the tower before buying upgrades; the owned venues belong at their authored locations and are not separate buildings to plop. Provide a suitable site, road and pedestrian connections, power, water and sewage. Exact public-road attachments depend on the map and placement. Optional services and businesses need their normal workers, goods, customers and city demand.
 
 The Jackson roadside shelter needs an ordinary city bus route and depot. The asset does not install a bus route or a tower-owned shuttle depot. Some people shown in the modeled photo areas are decorative props.
 
-This is a **NEW listing** with its own subscription. If you still have the legacy WIP package installed, disable it when using this completed package. Enable only one Sears | Willis Tower package in a playset; the versions share stable building identities to preserve the authored upgrade/companion relationships.
+This is a **NEW listing** with its own subscription. If you still have the legacy WIP package installed, disable it when using this completed package. Enable only one Sears | Willis Tower package in a playset; the versions share stable building identities to preserve the authored upgrade and operating-venue relationships.
 
 ## Performance and compatibility
 
 The nine-video 5 fps version reduced median native render-callback intervals by about 57% in matched paused/normal/maximum-speed Jackson close-ups on the test PC. Results depend on view, hardware, graphics settings, city and other mods; this is not a guaranteed frame rate. Video playback rate is separate from game FPS.
 
-Reviewed on Windows, Cities: Skylines II 1.7.0f1 (1452.d68f). The companion verifies the reviewed game assembly and declines to activate after an unreviewed game update. Final QA used Write Everywhere disabled; compatibility with Write Everywhere is not certified. Source, build instructions, validation scope and limitations are on GitHub.
+Reviewed on Windows, Cities: Skylines II 1.7.0f1 (1452.d68f). The bundled venue runtime verifies the reviewed game assembly and declines to activate after an unreviewed game update. Final QA used Write Everywhere disabled; compatibility with Write Everywhere is not certified. Source, build instructions, validation scope and limitations are on GitHub.
 
 ## Support and project
 
@@ -40,6 +40,6 @@ Reviewed on Windows, Cities: Skylines II 1.7.0f1 (1452.d68f). The companion veri
 
 Paradox permits ten listing screenshots. [Explore all day/night, close/far and interior views in the complete gallery](https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/blob/main/docs/gallery/README.md).
 
-The complete gallery contains 28 photographs of the accepted 5 fps build and one earlier native garage QA photograph of a real returning fire engine. No synthetic vehicle was inserted.
+The complete gallery preserves the day/night and interior photography, replaces the hotel-lounge image with the current approved furniture, and retains one explicitly labeled earlier native garage QA photograph of a real returning fire engine. No synthetic vehicle was inserted.
 
 AI-assisted development, custom artwork and promotional cover composition. Gallery photographs are actual in-game captures. No endorsement by the depicted building, businesses, Colossal Order or Paradox Interactive is implied.

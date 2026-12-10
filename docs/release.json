@@ -1,34 +1,39 @@
 {
+  "utc": "2026-12-10T08:05:46.209057+00:00",
   "name": "GPT's Sears | Willis Tower",
   "creator": "X_Bean_X",
   "version": "1.420.72",
-  "status": "Published Unlisted at user request; anonymous Paradox and public GitHub downloads verified",
-  "payloadSHA256": "56536e57e03488cc6ec6fec7ced29be455793792ddd02e53b67f385b0a9a7ddb",
-  "runtimeCompanion": "0.4.10.0",
-  "publicCompanionId": "171547",
-  "publicTowerId": "171549",
-  "legacyTowerId": "170634",
-  "galleryImages": 29,
-  "github": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower",
-  "forum": "https://forum.paradoxplaza.com/forum/threads/gpts-sears-willis-tower.1953167/",
-  "kofi": "https://ko-fi.com/x_bean_x",
-  "acceptedPayloadSHA256": "cac111f02559df63239f3a9b4bf26e7cdd096c3a454313674e4e613efe0ee08f",
-  "requiredMods": [
-    "74604",
-    "171547"
+  "newListing": true,
+  "visibility": "Unlisted",
+  "finalPayloadSHA256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03",
+  "outerPackageCID": "34a080100ed542b6a64954cbbfd69e71",
+  "nativePackageName": "GPTs Sears - Willis Tower 1.420.72 All In One",
+  "nativeMembers": 5595,
+  "embeddedRuntimeVersion": "0.4.11.0",
+  "embeddedRuntimeSHA256": "2893c58a333c2185274943ce7b80f19ba78b4096480ccc73196f45e3c9cb7bdc",
+  "requiredCompanionPublicId": null,
+  "modDependencies": [
+    "74604"
   ],
-  "requiredDLCs": [
+  "dlcDependencies": [
     "ParkAdventures"
   ],
-  "dependencyOnlyFinalization": true,
-  "paradox": "https://mods.paradoxplaza.com/mods/171549/Any",
-  "companion": "https://mods.paradoxplaza.com/mods/171547/Windows",
-  "paradoxGalleryImages": 10,
-  "fullGalleryImages": 29,
-  "fullGallery": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/blob/main/docs/gallery/README.md",
-  "githubRelease": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower/releases/tag/v1.420.72",
-  "githubReleaseTag": "v1.420.72",
-  "taggedSourceCommit": "1231dd1e470c832957664a81f31bc3f9e54c6068",
-  "publicDownloadsVerified": true,
-  "paradoxVisibility": "unlisted"
+  "readyForNativeSharing": true,
+  "freshCombinedPlacementVerified": true,
+  "finalFreshSaveReloadVerified": true,
+  "existingCityColdLoadVerified": true,
+  "galleryCount": 29,
+  "paradoxGalleryCount": 10,
+  "replacedGalleryImages": [
+    "12-hotel-reception-r2.jpg"
+  ],
+  "newFurnitureImage": "12-lobby-seating-current.jpg",
+  "github": "https://github.com/X-X-Bean-X-X/GPTsSearsWillisTower",
+  "githubReleaseTag": "v1.420.72-all-in-one",
+  "forum": "https://forum.paradoxplaza.com/forum/threads/gpts-sears-willis-tower.1953167/",
+  "kofi": "https://ko-fi.com/x_bean_x",
+  "publishedId": null,
+  "packageFile": "GPTs Sears - Willis Tower 1.420.72 All In One.cok",
+  "publicationStatus": "native-upload-pending",
+  "validationReport": "validation-all-in-one.json"
 }

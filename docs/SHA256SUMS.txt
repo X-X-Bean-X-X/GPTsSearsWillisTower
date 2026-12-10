@@ -1,1 +1,3 @@
-486736f6608601420e5997f47a95a6ce82a5b1ff0c4fbe7770dbe8ba46e93e2c  GPTs Sears - Willis Tower WIP 0.1.72.cok
+de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03  GPTs Sears - Willis Tower 1.420.72 All In One.cok
+e0f7dd09a11d868373b09e5597f6acb087a17267ec81b9a55c46074441b989d3  GPTs-Sears-Willis-Tower-1.420.72-All-In-One.zip
+f980a27f320e3e6faf14d873d19741d18484587ed69b9f579d93c97a846de616  GPTs-Sears-Willis-Tower-1.420.72-Gallery.zip

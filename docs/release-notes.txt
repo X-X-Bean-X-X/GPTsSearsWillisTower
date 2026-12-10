@@ -1,13 +1,3 @@
-1.420.72 - First completed release listing
+1.420.72 — All-in-one release
 
-Combines the tower, furnished podium and observation-level spaces, optional venues and civic upgrades in one building to place. Includes the approved square cover and detailed nighttime Signature Buildings icon.
-
-All nine videos remain on both native displays at 5 fps, with independent playlist ordering and a 925-second authored cycle. Each display uses 1764 animation bones instead of 5194. Matched paused/1x/selected-4x close-up median native callback intervals improved from 119.10/120.63/120.53 ms to 51.40/52.00/52.36 ms on the test PC. This is a scoped measurement, not a guaranteed frame rate.
-
-Carries forward the tested garage repairs, fixed owned-venue placement, operating hotel/restaurant/shop profiles, civic-service corrections, native lighting, artwork and final icon. The required venue companion is 0.4.10, with bundled Harmony 2.2.2 and its MIT license. Anarchy and owned Park Adventures are required.
-
-Published through the native CS2 Editor asset-sharing workflow as new Paradox item 171549 under X_Bean_X. The old WIP item 170634 is retained. Enable only one tower package per playset. Public Paradox tower and companion downloads match the tested release bytes. The final dependency binding changes only package.deps; all other 5589 accepted asset members are unchanged.
-
-Paradox hosts ten selected screenshots. The complete 29-photo gallery is included here and on GitHub; its real fire-engine garage photograph is explicitly labeled as earlier native QA.
-
-Reviewed Windows game build: 1.7.0f1 (1452.d68f). Companion Game.dll fingerprint checks remain active. Final QA used Write Everywhere disabled. See docs for exact test scope, the retained passive-playback duration qualification and compatibility limits.
+New self-contained listing: tower, optional upgrades and operating-venue runtime ship together. No separate Sears companion item is required. Native compatibility aliases preserve the supported older tower identifiers; missing-prefab lookups are guarded. Requested lobby/First Aid seating, statue relocation, small-counter removal, marked-chair removal and aligned 95 cm couch gaps are included. Both displays retain all nine videos at native 5 fps. Approved cover/icon and day/night gallery retained, with an updated actual lobby photograph. Anarchy and owned Park Adventures remain required.

@@ -1,0 +1,56 @@
+{
+  "dateUTC": "2026-12-10T08:43:28.722864+00:00",
+  "packageSHA256": "de1150b1769a21f9d22ba804483e5cfffb7936347951da9272e13c27b6595c03",
+  "nativeMembers": 5595,
+  "allMembersStored": true,
+  "fullPackageCRC": true,
+  "freshNativePlacement": true,
+  "nativeUpgradePurchases": 25,
+  "fixedVenueAnchors": 16,
+  "misalignedAnchors": 0,
+  "accessWarnings": 0,
+  "garageClassDirectionPolicy": {
+    "passed": 24,
+    "total": 24
+  },
+  "pedestrianGraphPaths": {
+    "passed": 50,
+    "total": 50
+  },
+  "nativeSaveAndReload": true,
+  "sameFrameAndTowerPoseAfterReload": true,
+  "qaCheckpointSHA256": "f8efc2008457317bd067d58dfeeda96aece3f8336c91916de79d935ceac4ca8c",
+  "qaCheckpointFullCRC": true,
+  "existingCityColdLoad": {
+    "installedUpgrades": 22,
+    "unresolvedTowerPrefabs": 0,
+    "legacyIdentifierAliasesVerified": 3928
+  },
+  "runtime": {
+    "version": "0.4.11.0",
+    "embedded": true,
+    "separateSubscriptionRequired": false,
+    "reviewedGameSHA256": "7e90cbafeccca140f70e91fd7f57c5c4bda5c1a7797187eb01bc05f6593b2760",
+    "runtimeSHA256": "2893c58a333c2185274943ce7b80f19ba78b4096480ccc73196f45e3c9cb7bdc",
+    "sourceFiles": {
+      "BundleIdentity.cs": "7ce2122d24c92007953b2f2f5813c3378368b2da4def8f2edeea0d7b8b9e5f0a",
+      "CoverageUpgradeAccessSystem.cs": "ef1e1c38c13dc4fa34e4b95e2c194110c819e123717ada565ec05e871a7d7794",
+      "FixedVenueAnchorSystem.cs": "3621539f709ae1525081e91b7955d5bfd66ea26d6b2568a20b3966ec28a41b9d",
+      "GalleriaBusinessSystem.cs": "08e6dc74bcbe1dea941f3aed5533567e9166610c04949bee92b8013db58e9da1",
+      "IndoorAmenitySystem.cs": "e3e928dd37fc2d23dad364380f1d33090feb11199f822df297c22ad736b1593e",
+      "Mod.cs": "007eb3fa02cb2b07cd58e95cbf66e0cf6484cd1bc91434cebb54d869fec97192",
+      "VenueCompanyProfileSystem.cs": "4a590db108aeceb91116d4c4e5decc08cf328f564fb07765891c634e542cff95"
+    },
+    "sdkRebuildPassed": true,
+    "fullILByteIdentical": true,
+    "fullILSHA256": "91de4ee7412124e2708ba6f2c03164943731cb5e8073807da65ee279dd114f4d"
+  },
+  "scope": "Native graph-policy checks, not repeated actual-vehicle trips; prior separately documented vehicle-motion evidence retained. Warm native save/reload plus separate previously verified cold city load.",
+  "limits": [
+    "The fresh graph-policy checks do not repeat actual vehicle-trip or service-demand tests; earlier motion evidence is separate.",
+    "Fresh native save/reload was a warm reload; existing-city cold-load coverage is separate.",
+    "Matched close-up performance figures are native render-callback intervals on the test PC, not guaranteed display FPS.",
+    "Write Everywhere compatibility is not certified.",
+    "The runtime intentionally declines activation on an unreviewed Game.dll fingerprint."
+  ]
+}
